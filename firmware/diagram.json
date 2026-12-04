@@ -1,0 +1,244 @@
+{
+  "version": 1,
+  "author": "ROVER-01",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "board-esp32-s3-devkitc-1",
+      "id": "esp",
+      "top": 0,
+      "left": 0,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-led",
+      "id": "lspd",
+      "top": -220,
+      "left": -150,
+      "attrs": {
+        "color": "yellow",
+        "label": "LEFT speed"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "lfwd",
+      "top": -160,
+      "left": -150,
+      "attrs": {
+        "color": "green",
+        "label": "LEFT fwd"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "lrev",
+      "top": -100,
+      "left": -150,
+      "attrs": {
+        "color": "red",
+        "label": "LEFT rev"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "rspd",
+      "top": -220,
+      "left": -60,
+      "attrs": {
+        "color": "yellow",
+        "label": "RIGHT speed"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "rfwd",
+      "top": -160,
+      "left": -60,
+      "attrs": {
+        "color": "green",
+        "label": "RIGHT fwd"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "rrev",
+      "top": -100,
+      "left": -60,
+      "attrs": {
+        "color": "red",
+        "label": "RIGHT rev"
+      }
+    },
+    {
+      "type": "wokwi-potentiometer",
+      "id": "batt",
+      "top": 40,
+      "left": 180,
+      "attrs": {
+        "value": "560"
+      }
+    },
+    {
+      "type": "wokwi-analog-joystick",
+      "id": "joy",
+      "top": 170,
+      "left": 180,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-neopixel",
+      "id": "rgb",
+      "top": -80,
+      "left": 120,
+      "attrs": {}
+    }
+  ],
+  "connections": [
+    [
+      "esp:TX",
+      "$serialMonitor:RX",
+      "",
+      []
+    ],
+    [
+      "esp:RX",
+      "$serialMonitor:TX",
+      "",
+      []
+    ],
+    [
+      "esp:14",
+      "lspd:A",
+      "green",
+      []
+    ],
+    [
+      "lspd:C",
+      "esp:GND.1",
+      "black",
+      []
+    ],
+    [
+      "esp:21",
+      "lfwd:A",
+      "green",
+      []
+    ],
+    [
+      "lfwd:C",
+      "esp:GND.1",
+      "black",
+      []
+    ],
+    [
+      "esp:47",
+      "lrev:A",
+      "green",
+      []
+    ],
+    [
+      "lrev:C",
+      "esp:GND.1",
+      "black",
+      []
+    ],
+    [
+      "esp:1",
+      "rspd:A",
+      "green",
+      []
+    ],
+    [
+      "rspd:C",
+      "esp:GND.1",
+      "black",
+      []
+    ],
+    [
+      "esp:2",
+      "rfwd:A",
+      "green",
+      []
+    ],
+    [
+      "rfwd:C",
+      "esp:GND.1",
+      "black",
+      []
+    ],
+    [
+      "esp:42",
+      "rrev:A",
+      "green",
+      []
+    ],
+    [
+      "rrev:C",
+      "esp:GND.1",
+      "black",
+      []
+    ],
+    [
+      "batt:SIG",
+      "esp:3",
+      "orange",
+      []
+    ],
+    [
+      "batt:VCC",
+      "esp:3V3.1",
+      "red",
+      []
+    ],
+    [
+      "batt:GND",
+      "esp:GND.2",
+      "black",
+      []
+    ],
+    [
+      "joy:HORZ",
+      "esp:4",
+      "blue",
+      []
+    ],
+    [
+      "joy:VERT",
+      "esp:5",
+      "violet",
+      []
+    ],
+    [
+      "joy:VCC",
+      "esp:3V3.2",
+      "red",
+      []
+    ],
+    [
+      "joy:GND",
+      "esp:GND.3",
+      "black",
+      []
+    ],
+    [
+      "rgb:DIN",
+      "esp:48",
+      "green",
+      []
+    ],
+    [
+      "rgb:VDD",
+      "esp:5V",
+      "red",
+      []
+    ],
+    [
+      "rgb:VSS",
+      "esp:GND.4",
+      "black",
+      []
+    ]
+  ],
+  "dependencies": {}
+}

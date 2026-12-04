@@ -1,0 +1,13 @@
+# Wokwi for VS Code: simulation of the ROVER-01 brain.
+# 1. Build the "wokwi" environment first (PlatformIO: env:wokwi -> Build).
+# 2. F1 -> "Wokwi: Start Simulator".
+[wokwi]
+version = 1
+firmware = '.pio/build/wokwi/firmware.bin'
+elf = '.pio/build/wokwi/firmware.elf'
+
+# Phone joystick page in your laptop browser: http://localhost:8180
+# (needs the Wokwi private gateway; if it does not open, use the joystick part)
+[[net.forward]]
+from = "localhost:8180"
+to = "target:80"
