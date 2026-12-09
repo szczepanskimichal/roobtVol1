@@ -1,0 +1,372 @@
+{
+  "version": 1,
+  "author": "ROVER-01",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "board-esp32-s3-devkitc-1",
+      "id": "esp",
+      "top": 0,
+      "left": 0,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-led",
+      "id": "spd",
+      "top": -160,
+      "left": -150,
+      "attrs": {
+        "color": "yellow",
+        "label": "MOTOR speed"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "fwd",
+      "top": -100,
+      "left": -150,
+      "attrs": {
+        "color": "green",
+        "label": "fwd"
+      }
+    },
+    {
+      "type": "wokwi-potentiometer",
+      "id": "knob",
+      "top": 40,
+      "left": 180,
+      "attrs": {
+        "value": "50"
+      }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btn",
+      "top": 180,
+      "left": 180,
+      "attrs": {
+        "color": "red",
+        "label": "ON/OFF"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "tred0",
+      "top": -200,
+      "left": 220,
+      "attrs": {
+        "color": "red",
+        "label": "tree red"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "rtred0",
+      "top": -130,
+      "left": 220,
+      "rotate": 90,
+      "attrs": {
+        "value": "220"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "tred1",
+      "top": -140,
+      "left": 220,
+      "attrs": {
+        "color": "red",
+        "label": "tree red"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "rtred1",
+      "top": -70,
+      "left": 220,
+      "rotate": 90,
+      "attrs": {
+        "value": "220"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "tyellow0",
+      "top": -200,
+      "left": 280,
+      "attrs": {
+        "color": "yellow",
+        "label": "tree yellow"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "rtyellow0",
+      "top": -130,
+      "left": 280,
+      "rotate": 90,
+      "attrs": {
+        "value": "220"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "tyellow1",
+      "top": -140,
+      "left": 280,
+      "attrs": {
+        "color": "yellow",
+        "label": "tree yellow"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "rtyellow1",
+      "top": -70,
+      "left": 280,
+      "rotate": 90,
+      "attrs": {
+        "value": "220"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "tgreen0",
+      "top": -200,
+      "left": 340,
+      "attrs": {
+        "color": "green",
+        "label": "tree green"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "rtgreen0",
+      "top": -130,
+      "left": 340,
+      "rotate": 90,
+      "attrs": {
+        "value": "220"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "tgreen1",
+      "top": -140,
+      "left": 340,
+      "attrs": {
+        "color": "green",
+        "label": "tree green"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "rtgreen1",
+      "top": -70,
+      "left": 340,
+      "rotate": 90,
+      "attrs": {
+        "value": "220"
+      }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "tbtn",
+      "top": 260,
+      "left": 180,
+      "attrs": {
+        "color": "green",
+        "label": "TREE"
+      }
+    }
+  ],
+  "connections": [
+    [
+      "esp:TX",
+      "$serialMonitor:RX",
+      "",
+      []
+    ],
+    [
+      "esp:RX",
+      "$serialMonitor:TX",
+      "",
+      []
+    ],
+    [
+      "esp:14",
+      "spd:A",
+      "green",
+      []
+    ],
+    [
+      "spd:C",
+      "esp:GND.1",
+      "black",
+      []
+    ],
+    [
+      "esp:21",
+      "fwd:A",
+      "green",
+      []
+    ],
+    [
+      "fwd:C",
+      "esp:GND.1",
+      "black",
+      []
+    ],
+    [
+      "knob:VCC",
+      "esp:3V3.1",
+      "red",
+      []
+    ],
+    [
+      "knob:GND",
+      "esp:GND.2",
+      "black",
+      []
+    ],
+    [
+      "knob:SIG",
+      "esp:1",
+      "orange",
+      []
+    ],
+    [
+      "btn:1.l",
+      "esp:2",
+      "blue",
+      []
+    ],
+    [
+      "btn:2.l",
+      "esp:GND.2",
+      "black",
+      []
+    ],
+    [
+      "esp:42",
+      "tred0:A",
+      "red",
+      []
+    ],
+    [
+      "tred0:C",
+      "rtred0:1",
+      "black",
+      []
+    ],
+    [
+      "rtred0:2",
+      "esp:GND.3",
+      "black",
+      []
+    ],
+    [
+      "esp:42",
+      "tred1:A",
+      "red",
+      []
+    ],
+    [
+      "tred1:C",
+      "rtred1:1",
+      "black",
+      []
+    ],
+    [
+      "rtred1:2",
+      "esp:GND.3",
+      "black",
+      []
+    ],
+    [
+      "esp:45",
+      "tyellow0:A",
+      "yellow",
+      []
+    ],
+    [
+      "tyellow0:C",
+      "rtyellow0:1",
+      "black",
+      []
+    ],
+    [
+      "rtyellow0:2",
+      "esp:GND.3",
+      "black",
+      []
+    ],
+    [
+      "esp:45",
+      "tyellow1:A",
+      "yellow",
+      []
+    ],
+    [
+      "tyellow1:C",
+      "rtyellow1:1",
+      "black",
+      []
+    ],
+    [
+      "rtyellow1:2",
+      "esp:GND.3",
+      "black",
+      []
+    ],
+    [
+      "esp:46",
+      "tgreen0:A",
+      "green",
+      []
+    ],
+    [
+      "tgreen0:C",
+      "rtgreen0:1",
+      "black",
+      []
+    ],
+    [
+      "rtgreen0:2",
+      "esp:GND.3",
+      "black",
+      []
+    ],
+    [
+      "esp:46",
+      "tgreen1:A",
+      "green",
+      []
+    ],
+    [
+      "tgreen1:C",
+      "rtgreen1:1",
+      "black",
+      []
+    ],
+    [
+      "rtgreen1:2",
+      "esp:GND.3",
+      "black",
+      []
+    ],
+    [
+      "tbtn:1.l",
+      "esp:0",
+      "green",
+      []
+    ],
+    [
+      "tbtn:2.l",
+      "esp:GND.3",
+      "black",
+      []
+    ]
+  ],
+  "dependencies": {}
+}

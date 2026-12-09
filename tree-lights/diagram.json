@@ -1,0 +1,499 @@
+{
+  "version": 1,
+  "author": "ROVER-01",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "board-esp32-s3-devkitc-1",
+      "id": "esp",
+      "top": 0,
+      "left": 0,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-led",
+      "id": "red0",
+      "top": -260,
+      "left": -200,
+      "attrs": {
+        "color": "red"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "red1",
+      "top": -190,
+      "left": -200,
+      "attrs": {
+        "color": "red"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "red2",
+      "top": -120,
+      "left": -200,
+      "attrs": {
+        "color": "red"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "yellow0",
+      "top": -260,
+      "left": -130,
+      "attrs": {
+        "color": "yellow"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "yellow1",
+      "top": -190,
+      "left": -130,
+      "attrs": {
+        "color": "yellow"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "yellow2",
+      "top": -120,
+      "left": -130,
+      "attrs": {
+        "color": "yellow"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "green0",
+      "top": -260,
+      "left": -60,
+      "attrs": {
+        "color": "green"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "green1",
+      "top": -190,
+      "left": -60,
+      "attrs": {
+        "color": "green"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "green2",
+      "top": -120,
+      "left": -60,
+      "attrs": {
+        "color": "green"
+      }
+    },
+    {
+      "type": "wokwi-potentiometer",
+      "id": "knob",
+      "top": 40,
+      "left": 180,
+      "attrs": {
+        "value": "50"
+      }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btn",
+      "top": 180,
+      "left": 180,
+      "attrs": {
+        "color": "green",
+        "label": "EFFECT"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "m0",
+      "top": -260,
+      "left": 120,
+      "attrs": {
+        "color": "red",
+        "label": "motor IN1"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "m1",
+      "top": -210,
+      "left": 120,
+      "attrs": {
+        "color": "red",
+        "label": "motor IN2"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "m2",
+      "top": -160,
+      "left": 120,
+      "attrs": {
+        "color": "red",
+        "label": "motor IN3"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "m3",
+      "top": -110,
+      "left": 120,
+      "attrs": {
+        "color": "red",
+        "label": "motor IN4"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "blue0",
+      "top": -260,
+      "left": 10,
+      "attrs": {
+        "color": "blue"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "blue1",
+      "top": -190,
+      "left": 10,
+      "attrs": {
+        "color": "blue"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "blue2",
+      "top": -120,
+      "left": 10,
+      "attrs": {
+        "color": "blue"
+      }
+    },
+    {
+      "type": "wokwi-lcd1602",
+      "id": "lcd",
+      "top": -420,
+      "left": -200,
+      "attrs": {
+        "pins": "i2c"
+      }
+    },
+    {
+      "type": "wokwi-led-ring",
+      "id": "star",
+      "top": -560,
+      "left": 150,
+      "attrs": {
+        "pixels": "8"
+      }
+    },
+    {
+      "type": "wokwi-buzzer",
+      "id": "bz",
+      "top": -300,
+      "left": 300,
+      "attrs": {
+        "volume": "0.2"
+      }
+    }
+  ],
+  "connections": [
+    [
+      "esp:TX",
+      "$serialMonitor:RX",
+      "",
+      []
+    ],
+    [
+      "esp:RX",
+      "$serialMonitor:TX",
+      "",
+      []
+    ],
+    [
+      "esp:42",
+      "red0:A",
+      "red",
+      []
+    ],
+    [
+      "red0:C",
+      "esp:GND.1",
+      "black",
+      []
+    ],
+    [
+      "esp:42",
+      "red1:A",
+      "red",
+      []
+    ],
+    [
+      "red1:C",
+      "esp:GND.1",
+      "black",
+      []
+    ],
+    [
+      "esp:42",
+      "red2:A",
+      "red",
+      []
+    ],
+    [
+      "red2:C",
+      "esp:GND.1",
+      "black",
+      []
+    ],
+    [
+      "esp:45",
+      "yellow0:A",
+      "yellow",
+      []
+    ],
+    [
+      "yellow0:C",
+      "esp:GND.1",
+      "black",
+      []
+    ],
+    [
+      "esp:45",
+      "yellow1:A",
+      "yellow",
+      []
+    ],
+    [
+      "yellow1:C",
+      "esp:GND.1",
+      "black",
+      []
+    ],
+    [
+      "esp:45",
+      "yellow2:A",
+      "yellow",
+      []
+    ],
+    [
+      "yellow2:C",
+      "esp:GND.1",
+      "black",
+      []
+    ],
+    [
+      "esp:46",
+      "green0:A",
+      "green",
+      []
+    ],
+    [
+      "green0:C",
+      "esp:GND.1",
+      "black",
+      []
+    ],
+    [
+      "esp:46",
+      "green1:A",
+      "green",
+      []
+    ],
+    [
+      "green1:C",
+      "esp:GND.1",
+      "black",
+      []
+    ],
+    [
+      "esp:46",
+      "green2:A",
+      "green",
+      []
+    ],
+    [
+      "green2:C",
+      "esp:GND.1",
+      "black",
+      []
+    ],
+    [
+      "knob:VCC",
+      "esp:3V3.1",
+      "red",
+      []
+    ],
+    [
+      "knob:GND",
+      "esp:GND.2",
+      "black",
+      []
+    ],
+    [
+      "knob:SIG",
+      "esp:1",
+      "orange",
+      []
+    ],
+    [
+      "btn:1.l",
+      "esp:2",
+      "blue",
+      []
+    ],
+    [
+      "btn:2.l",
+      "esp:GND.2",
+      "black",
+      []
+    ],
+    [
+      "esp:14",
+      "m0:A",
+      "purple",
+      []
+    ],
+    [
+      "m0:C",
+      "esp:GND.1",
+      "black",
+      []
+    ],
+    [
+      "esp:21",
+      "m1:A",
+      "purple",
+      []
+    ],
+    [
+      "m1:C",
+      "esp:GND.1",
+      "black",
+      []
+    ],
+    [
+      "esp:47",
+      "m2:A",
+      "purple",
+      []
+    ],
+    [
+      "m2:C",
+      "esp:GND.1",
+      "black",
+      []
+    ],
+    [
+      "esp:41",
+      "m3:A",
+      "purple",
+      []
+    ],
+    [
+      "m3:C",
+      "esp:GND.1",
+      "black",
+      []
+    ],
+    [
+      "esp:40",
+      "blue0:A",
+      "blue",
+      []
+    ],
+    [
+      "blue0:C",
+      "esp:GND.1",
+      "black",
+      []
+    ],
+    [
+      "esp:40",
+      "blue1:A",
+      "blue",
+      []
+    ],
+    [
+      "blue1:C",
+      "esp:GND.1",
+      "black",
+      []
+    ],
+    [
+      "esp:40",
+      "blue2:A",
+      "blue",
+      []
+    ],
+    [
+      "blue2:C",
+      "esp:GND.1",
+      "black",
+      []
+    ],
+    [
+      "lcd:SDA",
+      "esp:3",
+      "green",
+      []
+    ],
+    [
+      "lcd:SCL",
+      "esp:39",
+      "purple",
+      []
+    ],
+    [
+      "lcd:VCC",
+      "esp:5V",
+      "red",
+      []
+    ],
+    [
+      "lcd:GND",
+      "esp:GND.1",
+      "black",
+      []
+    ],
+    [
+      "star:DIN",
+      "esp:38",
+      "orange",
+      []
+    ],
+    [
+      "star:VCC",
+      "esp:5V",
+      "red",
+      []
+    ],
+    [
+      "star:GND",
+      "esp:GND.1",
+      "black",
+      []
+    ],
+    [
+      "bz:2",
+      "esp:4",
+      "orange",
+      []
+    ],
+    [
+      "bz:1",
+      "esp:GND.1",
+      "black",
+      []
+    ]
+  ],
+  "dependencies": {}
+}
