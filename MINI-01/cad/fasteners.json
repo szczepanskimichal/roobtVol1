@@ -1,0 +1,3839 @@
+[
+ {
+  "type": "screw",
+  "spec": "M3x6",
+  "d": 3,
+  "L": 6,
+  "link": "base_link",
+  "p": [
+   -27.200000000000003,
+   -17.5,
+   22.2
+  ],
+  "n": [
+   0,
+   0,
+   1
+  ],
+  "joins": [
+   "motor_J1_28BYJ48",
+   "base_shell"
+  ],
+  "removed": [
+   "base_bottom"
+  ],
+  "tapped": false,
+  "note": "nut first into the trap from the top (before the turret goes on)",
+  "bench": false
+ },
+ {
+  "type": "nut",
+  "spec": "nut M3",
+  "d": 3,
+  "link": "base_link",
+  "p": [
+   -27.200000000000003,
+   -17.5,
+   23.6
+  ],
+  "n": [
+   0,
+   0,
+   1
+  ],
+  "joins": [],
+  "removed": [],
+  "note": ""
+ },
+ {
+  "type": "screw",
+  "spec": "M3x6",
+  "d": 3,
+  "L": 6,
+  "link": "base_link",
+  "p": [
+   -27.200000000000003,
+   17.5,
+   22.2
+  ],
+  "n": [
+   0,
+   0,
+   1
+  ],
+  "joins": [
+   "motor_J1_28BYJ48",
+   "base_shell"
+  ],
+  "removed": [
+   "base_bottom"
+  ],
+  "tapped": false,
+  "note": "nut first into the trap from the top (before the turret goes on)",
+  "bench": false
+ },
+ {
+  "type": "nut",
+  "spec": "nut M3",
+  "d": 3,
+  "link": "base_link",
+  "p": [
+   -27.200000000000003,
+   17.5,
+   23.6
+  ],
+  "n": [
+   0,
+   0,
+   1
+  ],
+  "joins": [],
+  "removed": [],
+  "note": ""
+ },
+ {
+  "type": "insert",
+  "spec": "insert M3",
+  "d": 3,
+  "link": "base_link",
+  "p": [
+   27.577164466275356,
+   27.577164466275352,
+   4.4
+  ],
+  "n": [
+   0,
+   0,
+   1
+  ],
+  "dia": 4.0,
+  "depth": 5.7,
+  "joins": [
+   "base_shell"
+  ],
+  "removed": []
+ },
+ {
+  "type": "screw",
+  "spec": "M3x8",
+  "d": 3,
+  "L": 8,
+  "link": "base_link",
+  "p": [
+   27.577164466275356,
+   27.577164466275352,
+   3.2
+  ],
+  "n": [
+   0,
+   0,
+   1
+  ],
+  "joins": [
+   "base_bottom",
+   "base_shell"
+  ],
+  "removed": [],
+  "tapped": false,
+  "note": "",
+  "bench": false
+ },
+ {
+  "type": "insert",
+  "spec": "insert M3",
+  "d": 3,
+  "link": "base_link",
+  "p": [
+   -27.577164466275352,
+   27.577164466275356,
+   4.4
+  ],
+  "n": [
+   0,
+   0,
+   1
+  ],
+  "dia": 4.0,
+  "depth": 5.7,
+  "joins": [
+   "base_shell"
+  ],
+  "removed": []
+ },
+ {
+  "type": "screw",
+  "spec": "M3x8",
+  "d": 3,
+  "L": 8,
+  "link": "base_link",
+  "p": [
+   -27.577164466275352,
+   27.577164466275356,
+   3.2
+  ],
+  "n": [
+   0,
+   0,
+   1
+  ],
+  "joins": [
+   "base_bottom",
+   "base_shell"
+  ],
+  "removed": [],
+  "tapped": false,
+  "note": "",
+  "bench": false
+ },
+ {
+  "type": "insert",
+  "spec": "insert M3",
+  "d": 3,
+  "link": "base_link",
+  "p": [
+   -27.57716446627536,
+   -27.577164466275352,
+   4.4
+  ],
+  "n": [
+   0,
+   0,
+   1
+  ],
+  "dia": 4.0,
+  "depth": 5.7,
+  "joins": [
+   "base_shell"
+  ],
+  "removed": []
+ },
+ {
+  "type": "screw",
+  "spec": "M3x8",
+  "d": 3,
+  "L": 8,
+  "link": "base_link",
+  "p": [
+   -27.57716446627536,
+   -27.577164466275352,
+   3.2
+  ],
+  "n": [
+   0,
+   0,
+   1
+  ],
+  "joins": [
+   "base_bottom",
+   "base_shell"
+  ],
+  "removed": [],
+  "tapped": false,
+  "note": "",
+  "bench": false
+ },
+ {
+  "type": "insert",
+  "spec": "insert M3",
+  "d": 3,
+  "link": "base_link",
+  "p": [
+   27.577164466275345,
+   -27.57716446627536,
+   4.4
+  ],
+  "n": [
+   0,
+   0,
+   1
+  ],
+  "dia": 4.0,
+  "depth": 5.7,
+  "joins": [
+   "base_shell"
+  ],
+  "removed": []
+ },
+ {
+  "type": "screw",
+  "spec": "M3x8",
+  "d": 3,
+  "L": 8,
+  "link": "base_link",
+  "p": [
+   27.577164466275345,
+   -27.57716446627536,
+   3.2
+  ],
+  "n": [
+   0,
+   0,
+   1
+  ],
+  "joins": [
+   "base_bottom",
+   "base_shell"
+  ],
+  "removed": [],
+  "tapped": false,
+  "note": "",
+  "bench": false
+ },
+ {
+  "type": "insert",
+  "spec": "insert M2",
+  "d": 2,
+  "link": "base_link",
+  "p": [
+   8,
+   -14,
+   16.0
+  ],
+  "n": [
+   0,
+   0,
+   1
+  ],
+  "dia": 3.2,
+  "depth": 4.0,
+  "joins": [
+   "base_shell"
+  ],
+  "removed": []
+ },
+ {
+  "type": "screw",
+  "spec": "M2x5",
+  "d": 2,
+  "L": 5,
+  "link": "base_link",
+  "p": [
+   8,
+   -14,
+   14.2
+  ],
+  "n": [
+   0,
+   0,
+   1
+  ],
+  "joins": [
+   "pcb_base_595_drivers",
+   "base_shell"
+  ],
+  "removed": [
+   "base_bottom"
+  ],
+  "tapped": false,
+  "note": "",
+  "bench": false
+ },
+ {
+  "type": "insert",
+  "spec": "insert M2",
+  "d": 2,
+  "link": "base_link",
+  "p": [
+   8,
+   14,
+   16.0
+  ],
+  "n": [
+   0,
+   0,
+   1
+  ],
+  "dia": 3.2,
+  "depth": 4.0,
+  "joins": [
+   "base_shell"
+  ],
+  "removed": []
+ },
+ {
+  "type": "screw",
+  "spec": "M2x5",
+  "d": 2,
+  "L": 5,
+  "link": "base_link",
+  "p": [
+   8,
+   14,
+   14.2
+  ],
+  "n": [
+   0,
+   0,
+   1
+  ],
+  "joins": [
+   "pcb_base_595_drivers",
+   "base_shell"
+  ],
+  "removed": [
+   "base_bottom"
+  ],
+  "tapped": false,
+  "note": "",
+  "bench": false
+ },
+ {
+  "type": "insert",
+  "spec": "insert M2",
+  "d": 2,
+  "link": "base_link",
+  "p": [
+   34,
+   -14,
+   16.0
+  ],
+  "n": [
+   0,
+   0,
+   1
+  ],
+  "dia": 3.2,
+  "depth": 4.0,
+  "joins": [
+   "base_shell"
+  ],
+  "removed": []
+ },
+ {
+  "type": "screw",
+  "spec": "M2x5",
+  "d": 2,
+  "L": 5,
+  "link": "base_link",
+  "p": [
+   34,
+   -14,
+   14.2
+  ],
+  "n": [
+   0,
+   0,
+   1
+  ],
+  "joins": [
+   "pcb_base_595_drivers",
+   "base_shell"
+  ],
+  "removed": [
+   "base_bottom"
+  ],
+  "tapped": false,
+  "note": "",
+  "bench": false
+ },
+ {
+  "type": "insert",
+  "spec": "insert M2",
+  "d": 2,
+  "link": "base_link",
+  "p": [
+   34,
+   14,
+   16.0
+  ],
+  "n": [
+   0,
+   0,
+   1
+  ],
+  "dia": 3.2,
+  "depth": 4.0,
+  "joins": [
+   "base_shell"
+  ],
+  "removed": []
+ },
+ {
+  "type": "screw",
+  "spec": "M2x5",
+  "d": 2,
+  "L": 5,
+  "link": "base_link",
+  "p": [
+   34,
+   14,
+   14.2
+  ],
+  "n": [
+   0,
+   0,
+   1
+  ],
+  "joins": [
+   "pcb_base_595_drivers",
+   "base_shell"
+  ],
+  "removed": [
+   "base_bottom"
+  ],
+  "tapped": false,
+  "note": "",
+  "bench": false
+ },
+ {
+  "type": "screw",
+  "spec": "M3x16",
+  "d": 3,
+  "L": 16,
+  "link": "base_link",
+  "p": [
+   53.5,
+   0.0,
+   3.2
+  ],
+  "n": [
+   0,
+   0,
+   -1
+  ],
+  "joins": [
+   "base_bottom",
+   "desk"
+  ],
+  "removed": [],
+  "tapped": false,
+  "note": "into the desk / base board: M3x16 + nut under a board, or a 3 mm wood screw",
+  "bench": true
+ },
+ {
+  "type": "screw",
+  "spec": "M3x16",
+  "d": 3,
+  "L": 16,
+  "link": "base_link",
+  "p": [
+   -26.74999999999999,
+   46.33235910246747,
+   3.2
+  ],
+  "n": [
+   0,
+   0,
+   -1
+  ],
+  "joins": [
+   "base_bottom",
+   "desk"
+  ],
+  "removed": [],
+  "tapped": false,
+  "note": "into the desk / base board: M3x16 + nut under a board, or a 3 mm wood screw",
+  "bench": true
+ },
+ {
+  "type": "screw",
+  "spec": "M3x16",
+  "d": 3,
+  "L": 16,
+  "link": "base_link",
+  "p": [
+   -26.750000000000025,
+   -46.33235910246745,
+   3.2
+  ],
+  "n": [
+   0,
+   0,
+   -1
+  ],
+  "joins": [
+   "base_bottom",
+   "desk"
+  ],
+  "removed": [],
+  "tapped": false,
+  "note": "into the desk / base board: M3x16 + nut under a board, or a 3 mm wood screw",
+  "bench": true
+ },
+ {
+  "type": "insert",
+  "spec": "insert M2",
+  "d": 2,
+  "link": "link1",
+  "p": [
+   -2.7249999999999988,
+   4.719838450625191,
+   -3.4
+  ],
+  "n": [
+   0,
+   0,
+   1
+  ],
+  "dia": 3.2,
+  "depth": 4.0,
+  "joins": [
+   "turret"
+  ],
+  "removed": []
+ },
+ {
+  "type": "screw",
+  "spec": "M2x6",
+  "d": 2,
+  "L": 6,
+  "link": "link1",
+  "p": [
+   -2.7249999999999988,
+   4.719838450625191,
+   -5.9
+  ],
+  "n": [
+   0,
+   0,
+   1
+  ],
+  "joins": [
+   "j1_retainer_washer",
+   "turret"
+  ],
+  "removed": [
+   "base_bottom"
+  ],
+  "tapped": false,
+  "note": "",
+  "bench": false
+ },
+ {
+  "type": "insert",
+  "spec": "insert M2",
+  "d": 2,
+  "link": "link1",
+  "p": [
+   -2.7250000000000023,
+   -4.719838450625189,
+   -3.4
+  ],
+  "n": [
+   0,
+   0,
+   1
+  ],
+  "dia": 3.2,
+  "depth": 4.0,
+  "joins": [
+   "turret"
+  ],
+  "removed": []
+ },
+ {
+  "type": "screw",
+  "spec": "M2x6",
+  "d": 2,
+  "L": 6,
+  "link": "link1",
+  "p": [
+   -2.7250000000000023,
+   -4.719838450625189,
+   -5.9
+  ],
+  "n": [
+   0,
+   0,
+   1
+  ],
+  "joins": [
+   "j1_retainer_washer",
+   "turret"
+  ],
+  "removed": [
+   "base_bottom"
+  ],
+  "tapped": false,
+  "note": "",
+  "bench": false
+ },
+ {
+  "type": "insert",
+  "spec": "insert M2",
+  "d": 2,
+  "link": "link1",
+  "p": [
+   13.499999999999998,
+   -29.9,
+   57.382685902179844
+  ],
+  "n": [
+   0,
+   1,
+   0
+  ],
+  "dia": 3.2,
+  "depth": 4.0,
+  "joins": [
+   "turret"
+  ],
+  "removed": []
+ },
+ {
+  "type": "insert",
+  "spec": "insert M2",
+  "d": 2,
+  "link": "link1",
+  "p": [
+   13.499999999999998,
+   29.9,
+   57.382685902179844
+  ],
+  "n": [
+   0,
+   -1,
+   0
+  ],
+  "dia": 3.2,
+  "depth": 4.0,
+  "joins": [
+   "turret"
+  ],
+  "removed": []
+ },
+ {
+  "type": "screw",
+  "spec": "M2x8",
+  "d": 2,
+  "L": 8,
+  "link": "link1",
+  "p": [
+   13.499999999999998,
+   -33.9,
+   57.382685902179844
+  ],
+  "n": [
+   0,
+   1,
+   0
+  ],
+  "joins": [
+   "plate_J2L_motor",
+   "turret"
+  ],
+  "removed": [
+   "cap_J2L_drum"
+  ],
+  "tapped": false,
+  "note": "",
+  "bench": false
+ },
+ {
+  "type": "screw",
+  "spec": "M2x8",
+  "d": 2,
+  "L": 8,
+  "link": "link1",
+  "p": [
+   13.499999999999998,
+   33.9,
+   57.382685902179844
+  ],
+  "n": [
+   0,
+   -1,
+   0
+  ],
+  "joins": [
+   "plate_J2R_motor",
+   "turret"
+  ],
+  "removed": [
+   "cap_J2R_drum"
+  ],
+  "tapped": false,
+  "note": "",
+  "bench": false
+ },
+ {
+  "type": "insert",
+  "spec": "insert M2",
+  "d": 2,
+  "link": "link1",
+  "p": [
+   19.091883092036785,
+   -29.9,
+   14.908116907963219
+  ],
+  "n": [
+   0,
+   1,
+   0
+  ],
+  "dia": 3.2,
+  "depth": 4.0,
+  "joins": [
+   "turret"
+  ],
+  "removed": []
+ },
+ {
+  "type": "insert",
+  "spec": "insert M2",
+  "d": 2,
+  "link": "link1",
+  "p": [
+   19.091883092036785,
+   29.9,
+   14.908116907963219
+  ],
+  "n": [
+   0,
+   -1,
+   0
+  ],
+  "dia": 3.2,
+  "depth": 4.0,
+  "joins": [
+   "turret"
+  ],
+  "removed": []
+ },
+ {
+  "type": "screw",
+  "spec": "M2x8",
+  "d": 2,
+  "L": 8,
+  "link": "link1",
+  "p": [
+   19.091883092036785,
+   -33.9,
+   14.908116907963219
+  ],
+  "n": [
+   0,
+   1,
+   0
+  ],
+  "joins": [
+   "plate_J2L_motor",
+   "turret"
+  ],
+  "removed": [
+   "cap_J2L_drum"
+  ],
+  "tapped": false,
+  "note": "",
+  "bench": false
+ },
+ {
+  "type": "screw",
+  "spec": "M2x8",
+  "d": 2,
+  "L": 8,
+  "link": "link1",
+  "p": [
+   19.091883092036785,
+   33.9,
+   14.908116907963219
+  ],
+  "n": [
+   0,
+   -1,
+   0
+  ],
+  "joins": [
+   "plate_J2R_motor",
+   "turret"
+  ],
+  "removed": [
+   "cap_J2R_drum"
+  ],
+  "tapped": false,
+  "note": "",
+  "bench": false
+ },
+ {
+  "type": "insert",
+  "spec": "insert M2",
+  "d": 2,
+  "link": "link1",
+  "p": [
+   -19.09188309203678,
+   -29.9,
+   14.908116907963212
+  ],
+  "n": [
+   0,
+   1,
+   0
+  ],
+  "dia": 3.2,
+  "depth": 4.0,
+  "joins": [
+   "turret"
+  ],
+  "removed": []
+ },
+ {
+  "type": "insert",
+  "spec": "insert M2",
+  "d": 2,
+  "link": "link1",
+  "p": [
+   -19.09188309203678,
+   29.9,
+   14.908116907963212
+  ],
+  "n": [
+   0,
+   -1,
+   0
+  ],
+  "dia": 3.2,
+  "depth": 4.0,
+  "joins": [
+   "turret"
+  ],
+  "removed": []
+ },
+ {
+  "type": "screw",
+  "spec": "M2x8",
+  "d": 2,
+  "L": 8,
+  "link": "link1",
+  "p": [
+   -19.09188309203678,
+   -33.9,
+   14.908116907963212
+  ],
+  "n": [
+   0,
+   1,
+   0
+  ],
+  "joins": [
+   "plate_J2L_motor",
+   "turret"
+  ],
+  "removed": [
+   "cap_J2L_drum"
+  ],
+  "tapped": false,
+  "note": "",
+  "bench": false
+ },
+ {
+  "type": "screw",
+  "spec": "M2x8",
+  "d": 2,
+  "L": 8,
+  "link": "link1",
+  "p": [
+   -19.09188309203678,
+   33.9,
+   14.908116907963212
+  ],
+  "n": [
+   0,
+   -1,
+   0
+  ],
+  "joins": [
+   "plate_J2R_motor",
+   "turret"
+  ],
+  "removed": [
+   "cap_J2R_drum"
+  ],
+  "tapped": false,
+  "note": "",
+  "bench": false
+ },
+ {
+  "type": "insert",
+  "spec": "insert M2",
+  "d": 2,
+  "link": "link1",
+  "p": [
+   0.0,
+   -52.599999999999994,
+   61.0
+  ],
+  "n": [
+   0,
+   1,
+   0
+  ],
+  "dia": 3.2,
+  "depth": 4.0,
+  "joins": [
+   "turret"
+  ],
+  "removed": []
+ },
+ {
+  "type": "insert",
+  "spec": "insert M2",
+  "d": 2,
+  "link": "link1",
+  "p": [
+   0.0,
+   52.599999999999994,
+   61.0
+  ],
+  "n": [
+   0,
+   -1,
+   0
+  ],
+  "dia": 3.2,
+  "depth": 4.0,
+  "joins": [
+   "turret"
+  ],
+  "removed": []
+ },
+ {
+  "type": "screw",
+  "spec": "M2x6",
+  "d": 2,
+  "L": 6,
+  "link": "link1",
+  "p": [
+   0.0,
+   -54.599999999999994,
+   61.0
+  ],
+  "n": [
+   0,
+   1,
+   0
+  ],
+  "joins": [
+   "cap_J2L_drum",
+   "turret"
+  ],
+  "removed": [],
+  "tapped": false,
+  "note": "",
+  "bench": false
+ },
+ {
+  "type": "screw",
+  "spec": "M2x6",
+  "d": 2,
+  "L": 6,
+  "link": "link1",
+  "p": [
+   0.0,
+   54.599999999999994,
+   61.0
+  ],
+  "n": [
+   0,
+   -1,
+   0
+  ],
+  "joins": [
+   "cap_J2R_drum",
+   "turret"
+  ],
+  "removed": [],
+  "tapped": false,
+  "note": "",
+  "bench": false
+ },
+ {
+  "type": "insert",
+  "spec": "insert M2",
+  "d": 2,
+  "link": "link1",
+  "p": [
+   23.382685902179844,
+   -52.599999999999994,
+   20.500000000000007
+  ],
+  "n": [
+   0,
+   1,
+   0
+  ],
+  "dia": 3.2,
+  "depth": 4.0,
+  "joins": [
+   "turret"
+  ],
+  "removed": []
+ },
+ {
+  "type": "insert",
+  "spec": "insert M2",
+  "d": 2,
+  "link": "link1",
+  "p": [
+   23.382685902179844,
+   52.599999999999994,
+   20.500000000000007
+  ],
+  "n": [
+   0,
+   -1,
+   0
+  ],
+  "dia": 3.2,
+  "depth": 4.0,
+  "joins": [
+   "turret"
+  ],
+  "removed": []
+ },
+ {
+  "type": "screw",
+  "spec": "M2x6",
+  "d": 2,
+  "L": 6,
+  "link": "link1",
+  "p": [
+   23.382685902179844,
+   -54.599999999999994,
+   20.500000000000007
+  ],
+  "n": [
+   0,
+   1,
+   0
+  ],
+  "joins": [
+   "cap_J2L_drum",
+   "turret"
+  ],
+  "removed": [],
+  "tapped": false,
+  "note": "",
+  "bench": false
+ },
+ {
+  "type": "screw",
+  "spec": "M2x6",
+  "d": 2,
+  "L": 6,
+  "link": "link1",
+  "p": [
+   23.382685902179844,
+   54.599999999999994,
+   20.500000000000007
+  ],
+  "n": [
+   0,
+   -1,
+   0
+  ],
+  "joins": [
+   "cap_J2R_drum",
+   "turret"
+  ],
+  "removed": [],
+  "tapped": false,
+  "note": "",
+  "bench": false
+ },
+ {
+  "type": "insert",
+  "spec": "insert M2",
+  "d": 2,
+  "link": "link1",
+  "p": [
+   -23.382685902179837,
+   -52.599999999999994,
+   20.499999999999986
+  ],
+  "n": [
+   0,
+   1,
+   0
+  ],
+  "dia": 3.2,
+  "depth": 4.0,
+  "joins": [
+   "turret"
+  ],
+  "removed": []
+ },
+ {
+  "type": "insert",
+  "spec": "insert M2",
+  "d": 2,
+  "link": "link1",
+  "p": [
+   -23.382685902179837,
+   52.599999999999994,
+   20.499999999999986
+  ],
+  "n": [
+   0,
+   -1,
+   0
+  ],
+  "dia": 3.2,
+  "depth": 4.0,
+  "joins": [
+   "turret"
+  ],
+  "removed": []
+ },
+ {
+  "type": "screw",
+  "spec": "M2x6",
+  "d": 2,
+  "L": 6,
+  "link": "link1",
+  "p": [
+   -23.382685902179837,
+   -54.599999999999994,
+   20.499999999999986
+  ],
+  "n": [
+   0,
+   1,
+   0
+  ],
+  "joins": [
+   "cap_J2L_drum",
+   "turret"
+  ],
+  "removed": [],
+  "tapped": false,
+  "note": "",
+  "bench": false
+ },
+ {
+  "type": "screw",
+  "spec": "M2x6",
+  "d": 2,
+  "L": 6,
+  "link": "link1",
+  "p": [
+   -23.382685902179837,
+   54.599999999999994,
+   20.499999999999986
+  ],
+  "n": [
+   0,
+   -1,
+   0
+  ],
+  "joins": [
+   "cap_J2R_drum",
+   "turret"
+  ],
+  "removed": [],
+  "tapped": false,
+  "note": "",
+  "bench": false
+ },
+ {
+  "type": "insert",
+  "spec": "insert M2",
+  "d": 2,
+  "link": "link1",
+  "p": [
+   0,
+   -21.0,
+   43.5
+  ],
+  "n": [
+   0,
+   1,
+   0
+  ],
+  "dia": 3.2,
+  "depth": 4.0,
+  "joins": [
+   "turret"
+  ],
+  "removed": []
+ },
+ {
+  "type": "insert",
+  "spec": "insert M2",
+  "d": 2,
+  "link": "link1",
+  "p": [
+   0,
+   21.0,
+   43.5
+  ],
+  "n": [
+   0,
+   -1,
+   0
+  ],
+  "dia": 3.2,
+  "depth": 4.0,
+  "joins": [
+   "turret"
+  ],
+  "removed": []
+ },
+ {
+  "type": "screw",
+  "spec": "M2x5",
+  "d": 2,
+  "L": 5,
+  "link": "link1",
+  "p": [
+   0,
+   -22.8,
+   43.5
+  ],
+  "n": [
+   0,
+   1,
+   0
+  ],
+  "joins": [
+   "keeper_J2L_pin",
+   "turret"
+  ],
+  "removed": [
+   "cap_J2L_drum",
+   "plate_J2L_motor",
+   "motor_J2L_24BYJ48",
+   "gear_J2L_pinion_12T",
+   "gear_J2L_36T_hub"
+  ],
+  "tapped": false,
+  "note": "",
+  "bench": false
+ },
+ {
+  "type": "screw",
+  "spec": "M2x5",
+  "d": 2,
+  "L": 5,
+  "link": "link1",
+  "p": [
+   0,
+   22.8,
+   43.5
+  ],
+  "n": [
+   0,
+   -1,
+   0
+  ],
+  "joins": [
+   "keeper_J2R_pin",
+   "turret"
+  ],
+  "removed": [
+   "cap_J2R_drum",
+   "plate_J2R_motor",
+   "motor_J2R_24BYJ48",
+   "gear_J2R_pinion_12T",
+   "gear_J2R_36T_hub"
+  ],
+  "tapped": false,
+  "note": "",
+  "bench": false
+ },
+ {
+  "type": "insert",
+  "spec": "insert M2",
+  "d": 2,
+  "link": "link1",
+  "p": [
+   -9.799999999999997,
+   -33.9,
+   28.0
+  ],
+  "n": [
+   0,
+   1,
+   0
+  ],
+  "dia": 3.2,
+  "depth": 4.0,
+  "joins": [
+   "plate_J2L_motor"
+  ],
+  "removed": []
+ },
+ {
+  "type": "insert",
+  "spec": "insert M2",
+  "d": 2,
+  "link": "link1",
+  "p": [
+   -9.799999999999997,
+   33.9,
+   28.0
+  ],
+  "n": [
+   0,
+   -1,
+   0
+  ],
+  "dia": 3.2,
+  "depth": 4.0,
+  "joins": [
+   "plate_J2R_motor"
+  ],
+  "removed": []
+ },
+ {
+  "type": "screw",
+  "spec": "M2x4",
+  "d": 2,
+  "L": 4,
+  "link": "link1",
+  "p": [
+   -9.799999999999997,
+   -34.699999999999996,
+   28.0
+  ],
+  "n": [
+   0,
+   1,
+   0
+  ],
+  "joins": [
+   "motor_J2L_24BYJ48",
+   "plate_J2L_motor"
+  ],
+  "removed": [
+   "cap_J2L_drum"
+  ],
+  "tapped": false,
+  "note": "washer under the head",
+  "bench": false
+ },
+ {
+  "type": "screw",
+  "spec": "M2x4",
+  "d": 2,
+  "L": 4,
+  "link": "link1",
+  "p": [
+   -9.799999999999997,
+   34.699999999999996,
+   28.0
+  ],
+  "n": [
+   0,
+   -1,
+   0
+  ],
+  "joins": [
+   "motor_J2R_24BYJ48",
+   "plate_J2R_motor"
+  ],
+  "removed": [
+   "cap_J2R_drum"
+  ],
+  "tapped": false,
+  "note": "washer under the head",
+  "bench": false
+ },
+ {
+  "type": "insert",
+  "spec": "insert M2",
+  "d": 2,
+  "link": "link1",
+  "p": [
+   20.200000000000003,
+   -33.9,
+   28.0
+  ],
+  "n": [
+   0,
+   1,
+   0
+  ],
+  "dia": 3.2,
+  "depth": 4.0,
+  "joins": [
+   "plate_J2L_motor"
+  ],
+  "removed": []
+ },
+ {
+  "type": "insert",
+  "spec": "insert M2",
+  "d": 2,
+  "link": "link1",
+  "p": [
+   20.200000000000003,
+   33.9,
+   28.0
+  ],
+  "n": [
+   0,
+   -1,
+   0
+  ],
+  "dia": 3.2,
+  "depth": 4.0,
+  "joins": [
+   "plate_J2R_motor"
+  ],
+  "removed": []
+ },
+ {
+  "type": "screw",
+  "spec": "M2x4",
+  "d": 2,
+  "L": 4,
+  "link": "link1",
+  "p": [
+   20.200000000000003,
+   -34.699999999999996,
+   28.0
+  ],
+  "n": [
+   0,
+   1,
+   0
+  ],
+  "joins": [
+   "motor_J2L_24BYJ48",
+   "plate_J2L_motor"
+  ],
+  "removed": [
+   "cap_J2L_drum"
+  ],
+  "tapped": false,
+  "note": "washer under the head",
+  "bench": false
+ },
+ {
+  "type": "screw",
+  "spec": "M2x4",
+  "d": 2,
+  "L": 4,
+  "link": "link1",
+  "p": [
+   20.200000000000003,
+   34.699999999999996,
+   28.0
+  ],
+  "n": [
+   0,
+   -1,
+   0
+  ],
+  "joins": [
+   "motor_J2R_24BYJ48",
+   "plate_J2R_motor"
+  ],
+  "removed": [
+   "cap_J2R_drum"
+  ],
+  "tapped": false,
+  "note": "washer under the head",
+  "bench": false
+ },
+ {
+  "type": "insert",
+  "spec": "insert M2",
+  "d": 2,
+  "link": "link2",
+  "p": [
+   8.262741699796951,
+   -19.7,
+   67.26274169979695
+  ],
+  "n": [
+   0,
+   1,
+   0
+  ],
+  "dia": 3.2,
+  "depth": 4.0,
+  "joins": [
+   "upper_arm"
+  ],
+  "removed": []
+ },
+ {
+  "type": "screw",
+  "spec": "M2x5",
+  "d": 2,
+  "L": 5,
+  "link": "link2",
+  "p": [
+   8.262741699796951,
+   -20.5,
+   67.26274169979695
+  ],
+  "n": [
+   0,
+   1,
+   0
+  ],
+  "joins": [
+   "motor_J3_24BYJ48",
+   "upper_arm"
+  ],
+  "removed": [
+   "cap_J3_drum"
+  ],
+  "tapped": false,
+  "note": "",
+  "bench": false
+ },
+ {
+  "type": "insert",
+  "spec": "insert M2",
+  "d": 2,
+  "link": "link2",
+  "p": [
+   8.262741699796951,
+   -19.7,
+   97.26274169979695
+  ],
+  "n": [
+   0,
+   1,
+   0
+  ],
+  "dia": 3.2,
+  "depth": 4.0,
+  "joins": [
+   "upper_arm"
+  ],
+  "removed": []
+ },
+ {
+  "type": "screw",
+  "spec": "M2x5",
+  "d": 2,
+  "L": 5,
+  "link": "link2",
+  "p": [
+   8.262741699796951,
+   -20.5,
+   97.26274169979695
+  ],
+  "n": [
+   0,
+   1,
+   0
+  ],
+  "joins": [
+   "motor_J3_24BYJ48",
+   "upper_arm"
+  ],
+  "removed": [
+   "cap_J3_drum"
+  ],
+  "tapped": false,
+  "note": "",
+  "bench": false
+ },
+ {
+  "type": "insert",
+  "spec": "insert M3",
+  "d": 3,
+  "link": "link2",
+  "p": [
+   -7.9195959492893335,
+   -22.2,
+   72.08040405071067
+  ],
+  "n": [
+   0,
+   1,
+   0
+  ],
+  "dia": 4.0,
+  "depth": 5.7,
+  "joins": [
+   "upper_arm"
+  ],
+  "removed": []
+ },
+ {
+  "type": "screw",
+  "spec": "M3x16",
+  "d": 3,
+  "L": 16,
+  "link": "link2",
+  "p": [
+   -7.9195959492893335,
+   -22.2,
+   72.08040405071067
+  ],
+  "n": [
+   0,
+   1,
+   0
+  ],
+  "joins": [
+   "gear_J3_compound_24T_12T",
+   "upper_arm"
+  ],
+  "removed": [
+   "cap_J3_drum"
+  ],
+  "tapped": false,
+  "note": "grease the shank: the compound gear turns on it",
+  "bench": false
+ },
+ {
+  "type": "insert",
+  "spec": "insert M2",
+  "d": 2,
+  "link": "link2",
+  "p": [
+   0.0,
+   -40.9,
+   102.5
+  ],
+  "n": [
+   0,
+   1,
+   0
+  ],
+  "dia": 3.2,
+  "depth": 4.0,
+  "joins": [
+   "upper_arm"
+  ],
+  "removed": []
+ },
+ {
+  "type": "screw",
+  "spec": "M2x6",
+  "d": 2,
+  "L": 6,
+  "link": "link2",
+  "p": [
+   0.0,
+   -42.9,
+   102.5
+  ],
+  "n": [
+   0,
+   1,
+   0
+  ],
+  "joins": [
+   "cap_J3_drum",
+   "upper_arm"
+  ],
+  "removed": [],
+  "tapped": false,
+  "note": "",
+  "bench": false
+ },
+ {
+  "type": "insert",
+  "spec": "insert M2",
+  "d": 2,
+  "link": "link2",
+  "p": [
+   19.48557158514987,
+   -40.9,
+   68.75
+  ],
+  "n": [
+   0,
+   1,
+   0
+  ],
+  "dia": 3.2,
+  "depth": 4.0,
+  "joins": [
+   "upper_arm"
+  ],
+  "removed": []
+ },
+ {
+  "type": "screw",
+  "spec": "M2x6",
+  "d": 2,
+  "L": 6,
+  "link": "link2",
+  "p": [
+   19.48557158514987,
+   -42.9,
+   68.75
+  ],
+  "n": [
+   0,
+   1,
+   0
+  ],
+  "joins": [
+   "cap_J3_drum",
+   "upper_arm"
+  ],
+  "removed": [],
+  "tapped": false,
+  "note": "",
+  "bench": false
+ },
+ {
+  "type": "insert",
+  "spec": "insert M2",
+  "d": 2,
+  "link": "link2",
+  "p": [
+   -19.485571585149863,
+   -40.9,
+   68.74999999999999
+  ],
+  "n": [
+   0,
+   1,
+   0
+  ],
+  "dia": 3.2,
+  "depth": 4.0,
+  "joins": [
+   "upper_arm"
+  ],
+  "removed": []
+ },
+ {
+  "type": "screw",
+  "spec": "M2x6",
+  "d": 2,
+  "L": 6,
+  "link": "link2",
+  "p": [
+   -19.485571585149863,
+   -42.9,
+   68.74999999999999
+  ],
+  "n": [
+   0,
+   1,
+   0
+  ],
+  "joins": [
+   "cap_J3_drum",
+   "upper_arm"
+  ],
+  "removed": [],
+  "tapped": false,
+  "note": "",
+  "bench": false
+ },
+ {
+  "type": "insert",
+  "spec": "insert M2",
+  "d": 2,
+  "link": "link2",
+  "p": [
+   -7.5,
+   14.5,
+   80.0
+  ],
+  "n": [
+   0,
+   -1,
+   0
+  ],
+  "dia": 3.2,
+  "depth": 4.0,
+  "joins": [
+   "upper_arm"
+  ],
+  "removed": []
+ },
+ {
+  "type": "screw",
+  "spec": "M2x6",
+  "d": 2,
+  "L": 6,
+  "link": "link2",
+  "p": [
+   -7.5,
+   16.5,
+   80.0
+  ],
+  "n": [
+   0,
+   -1,
+   0
+  ],
+  "joins": [
+   "pin_J3_hollow_cable_axle",
+   "upper_arm"
+  ],
+  "removed": [
+   "pcb_freenove_esp32s3_cam"
+  ],
+  "tapped": false,
+  "note": "",
+  "bench": false
+ },
+ {
+  "type": "insert",
+  "spec": "insert M2",
+  "d": 2,
+  "link": "link2",
+  "p": [
+   7.5,
+   14.5,
+   80.0
+  ],
+  "n": [
+   0,
+   -1,
+   0
+  ],
+  "dia": 3.2,
+  "depth": 4.0,
+  "joins": [
+   "upper_arm"
+  ],
+  "removed": []
+ },
+ {
+  "type": "screw",
+  "spec": "M2x6",
+  "d": 2,
+  "L": 6,
+  "link": "link2",
+  "p": [
+   7.5,
+   16.5,
+   80.0
+  ],
+  "n": [
+   0,
+   -1,
+   0
+  ],
+  "joins": [
+   "pin_J3_hollow_cable_axle",
+   "upper_arm"
+  ],
+  "removed": [
+   "pcb_freenove_esp32s3_cam"
+  ],
+  "tapped": false,
+  "note": "",
+  "bench": false
+ },
+ {
+  "type": "insert",
+  "spec": "insert M2",
+  "d": 2,
+  "link": "link3",
+  "p": [
+   -10.0,
+   -4.0,
+   37.5
+  ],
+  "n": [
+   1,
+   0,
+   0
+  ],
+  "dia": 3.2,
+  "depth": 4.0,
+  "joins": [
+   "forearm"
+  ],
+  "removed": []
+ },
+ {
+  "type": "screw",
+  "spec": "M2x5",
+  "d": 2,
+  "L": 5,
+  "link": "link3",
+  "p": [
+   -11.6,
+   -4.0,
+   37.5
+  ],
+  "n": [
+   1,
+   0,
+   0
+  ],
+  "joins": [
+   "pcb_forearm_595_npn",
+   "forearm"
+  ],
+  "removed": [],
+  "tapped": false,
+  "note": "",
+  "bench": false
+ },
+ {
+  "type": "insert",
+  "spec": "insert M2",
+  "d": 2,
+  "link": "link3",
+  "p": [
+   -10.0,
+   6.5,
+   51.5
+  ],
+  "n": [
+   1,
+   0,
+   0
+  ],
+  "dia": 3.2,
+  "depth": 4.0,
+  "joins": [
+   "forearm"
+  ],
+  "removed": []
+ },
+ {
+  "type": "screw",
+  "spec": "M2x5",
+  "d": 2,
+  "L": 5,
+  "link": "link3",
+  "p": [
+   -11.6,
+   6.5,
+   51.5
+  ],
+  "n": [
+   1,
+   0,
+   0
+  ],
+  "joins": [
+   "pcb_forearm_595_npn",
+   "forearm"
+  ],
+  "removed": [],
+  "tapped": false,
+  "note": "",
+  "bench": false
+ },
+ {
+  "type": "insert",
+  "spec": "insert M2",
+  "d": 2,
+  "link": "link3",
+  "p": [
+   11.0,
+   -7.62,
+   38.2
+  ],
+  "n": [
+   -1,
+   0,
+   0
+  ],
+  "dia": 3.2,
+  "depth": 4.0,
+  "joins": [
+   "forearm"
+  ],
+  "removed": []
+ },
+ {
+  "type": "screw",
+  "spec": "M2x5",
+  "d": 2,
+  "L": 5,
+  "link": "link3",
+  "p": [
+   12.6,
+   -7.62,
+   38.2
+  ],
+  "n": [
+   -1,
+   0,
+   0
+  ],
+  "joins": [
+   "pcb_mpu6050",
+   "forearm"
+  ],
+  "removed": [],
+  "tapped": false,
+  "note": "",
+  "bench": false
+ },
+ {
+  "type": "insert",
+  "spec": "insert M2",
+  "d": 2,
+  "link": "link3",
+  "p": [
+   11.0,
+   7.62,
+   38.2
+  ],
+  "n": [
+   -1,
+   0,
+   0
+  ],
+  "dia": 3.2,
+  "depth": 4.0,
+  "joins": [
+   "forearm"
+  ],
+  "removed": []
+ },
+ {
+  "type": "screw",
+  "spec": "M2x5",
+  "d": 2,
+  "L": 5,
+  "link": "link3",
+  "p": [
+   12.6,
+   7.62,
+   38.2
+  ],
+  "n": [
+   -1,
+   0,
+   0
+  ],
+  "joins": [
+   "pcb_mpu6050",
+   "forearm"
+  ],
+  "removed": [],
+  "tapped": false,
+  "note": "",
+  "bench": false
+ },
+ {
+  "type": "insert",
+  "spec": "insert M2",
+  "d": 2,
+  "link": "link3",
+  "p": [
+   13.5,
+   -16.5,
+   63.0
+  ],
+  "n": [
+   -1,
+   0,
+   0
+  ],
+  "dia": 3.2,
+  "depth": 4.0,
+  "joins": [
+   "forearm"
+  ],
+  "removed": []
+ },
+ {
+  "type": "screw",
+  "spec": "M2x6",
+  "d": 2,
+  "L": 6,
+  "link": "link3",
+  "p": [
+   15.5,
+   -16.5,
+   63.0
+  ],
+  "n": [
+   -1,
+   0,
+   0
+  ],
+  "joins": [
+   "lid_J4_motor",
+   "forearm"
+  ],
+  "removed": [],
+  "tapped": false,
+  "note": "",
+  "bench": false
+ },
+ {
+  "type": "insert",
+  "spec": "insert M2",
+  "d": 2,
+  "link": "link3",
+  "p": [
+   13.5,
+   16.5,
+   63.0
+  ],
+  "n": [
+   -1,
+   0,
+   0
+  ],
+  "dia": 3.2,
+  "depth": 4.0,
+  "joins": [
+   "forearm"
+  ],
+  "removed": []
+ },
+ {
+  "type": "screw",
+  "spec": "M2x6",
+  "d": 2,
+  "L": 6,
+  "link": "link3",
+  "p": [
+   15.5,
+   16.5,
+   63.0
+  ],
+  "n": [
+   -1,
+   0,
+   0
+  ],
+  "joins": [
+   "lid_J4_motor",
+   "forearm"
+  ],
+  "removed": [],
+  "tapped": false,
+  "note": "",
+  "bench": false
+ },
+ {
+  "type": "screw",
+  "spec": "M2x6",
+  "d": 2,
+  "L": 6,
+  "link": "link3",
+  "p": [
+   15.5,
+   -15.0,
+   74.0
+  ],
+  "n": [
+   -1,
+   0,
+   0
+  ],
+  "joins": [
+   "motor_J4_24BYJ48",
+   "lid_J4_motor"
+  ],
+  "removed": [
+   "wrist_drive_hub"
+  ],
+  "tapped": false,
+  "note": "M2 + washer in the 3.2 ear hole (low head clears the wrist hub); motor + lid go in as one unit",
+  "bench": false
+ },
+ {
+  "type": "nut",
+  "spec": "nut M2",
+  "d": 2,
+  "link": "link3",
+  "p": [
+   12.7,
+   -15.0,
+   74.0
+  ],
+  "n": [
+   -1,
+   0,
+   0
+  ],
+  "joins": [],
+  "removed": [],
+  "note": ""
+ },
+ {
+  "type": "screw",
+  "spec": "M2x6",
+  "d": 2,
+  "L": 6,
+  "link": "link3",
+  "p": [
+   15.5,
+   15.0,
+   74.0
+  ],
+  "n": [
+   -1,
+   0,
+   0
+  ],
+  "joins": [
+   "motor_J4_24BYJ48",
+   "lid_J4_motor"
+  ],
+  "removed": [
+   "wrist_drive_hub"
+  ],
+  "tapped": false,
+  "note": "M2 + washer in the 3.2 ear hole (low head clears the wrist hub); motor + lid go in as one unit",
+  "bench": false
+ },
+ {
+  "type": "nut",
+  "spec": "nut M2",
+  "d": 2,
+  "link": "link3",
+  "p": [
+   12.7,
+   15.0,
+   74.0
+  ],
+  "n": [
+   -1,
+   0,
+   0
+  ],
+  "joins": [],
+  "removed": [],
+  "note": ""
+ },
+ {
+  "type": "insert",
+  "spec": "insert M2",
+  "d": 2,
+  "link": "link3",
+  "p": [
+   -17.9,
+   38.1,
+   -5.950000000000003
+  ],
+  "n": [
+   0,
+   -1,
+   0
+  ],
+  "dia": 3.2,
+  "depth": 4.0,
+  "joins": [
+   "esp_frame"
+  ],
+  "removed": []
+ },
+ {
+  "type": "screw",
+  "spec": "M2x6",
+  "d": 2,
+  "L": 6,
+  "link": "link3",
+  "p": [
+   -17.9,
+   40.6,
+   -5.950000000000003
+  ],
+  "n": [
+   0,
+   -1,
+   0
+  ],
+  "joins": [
+   "esp_clamp_left",
+   "esp_frame"
+  ],
+  "removed": [],
+  "tapped": false,
+  "note": "",
+  "bench": false
+ },
+ {
+  "type": "insert",
+  "spec": "insert M2",
+  "d": 2,
+  "link": "link3",
+  "p": [
+   17.9,
+   38.1,
+   -5.950000000000003
+  ],
+  "n": [
+   0,
+   -1,
+   0
+  ],
+  "dia": 3.2,
+  "depth": 4.0,
+  "joins": [
+   "esp_frame"
+  ],
+  "removed": []
+ },
+ {
+  "type": "screw",
+  "spec": "M2x6",
+  "d": 2,
+  "L": 6,
+  "link": "link3",
+  "p": [
+   17.9,
+   40.6,
+   -5.950000000000003
+  ],
+  "n": [
+   0,
+   -1,
+   0
+  ],
+  "joins": [
+   "esp_clamp_right",
+   "esp_frame"
+  ],
+  "removed": [],
+  "tapped": false,
+  "note": "",
+  "bench": false
+ },
+ {
+  "type": "insert",
+  "spec": "insert M2",
+  "d": 2,
+  "link": "link3",
+  "p": [
+   0,
+   15.0,
+   26.0
+  ],
+  "n": [
+   0,
+   -1,
+   0
+  ],
+  "dia": 3.2,
+  "depth": 4.0,
+  "joins": [
+   "forearm"
+  ],
+  "removed": []
+ },
+ {
+  "type": "screw",
+  "spec": "M2x6",
+  "d": 2,
+  "L": 6,
+  "link": "link3",
+  "p": [
+   0,
+   17.5,
+   26.0
+  ],
+  "n": [
+   0,
+   -1,
+   0
+  ],
+  "joins": [
+   "esp_frame",
+   "forearm"
+  ],
+  "removed": [
+   "pcb_freenove_esp32s3_cam",
+   "esp_clamp_left",
+   "esp_clamp_right",
+   "cable_esp_dupont"
+  ],
+  "tapped": false,
+  "note": "",
+  "bench": false
+ },
+ {
+  "type": "insert",
+  "spec": "insert M2",
+  "d": 2,
+  "link": "link3",
+  "p": [
+   0,
+   15.0,
+   46.0
+  ],
+  "n": [
+   0,
+   -1,
+   0
+  ],
+  "dia": 3.2,
+  "depth": 4.0,
+  "joins": [
+   "forearm"
+  ],
+  "removed": []
+ },
+ {
+  "type": "screw",
+  "spec": "M2x6",
+  "d": 2,
+  "L": 6,
+  "link": "link3",
+  "p": [
+   0,
+   17.5,
+   46.0
+  ],
+  "n": [
+   0,
+   -1,
+   0
+  ],
+  "joins": [
+   "esp_frame",
+   "forearm"
+  ],
+  "removed": [
+   "pcb_freenove_esp32s3_cam",
+   "esp_clamp_left",
+   "esp_clamp_right",
+   "cable_esp_dupont"
+  ],
+  "tapped": false,
+  "note": "",
+  "bench": false
+ },
+ {
+  "type": "insert",
+  "spec": "insert M2",
+  "d": 2,
+  "link": "link4",
+  "p": [
+   17.6,
+   -6.0,
+   27.0
+  ],
+  "n": [
+   -1,
+   0,
+   0
+  ],
+  "dia": 3.2,
+  "depth": 4.0,
+  "joins": [
+   "wrist_gripper_body"
+  ],
+  "removed": []
+ },
+ {
+  "type": "screw",
+  "spec": "M2x6",
+  "d": 2,
+  "L": 6,
+  "link": "link4",
+  "p": [
+   20.2,
+   -6.0,
+   27.0
+  ],
+  "n": [
+   -1,
+   0,
+   0
+  ],
+  "joins": [
+   "wrist_drive_hub",
+   "wrist_gripper_body"
+  ],
+  "removed": [],
+  "tapped": false,
+  "note": "",
+  "bench": false
+ },
+ {
+  "type": "insert",
+  "spec": "insert M2",
+  "d": 2,
+  "link": "link4",
+  "p": [
+   17.6,
+   6.0,
+   27.0
+  ],
+  "n": [
+   -1,
+   0,
+   0
+  ],
+  "dia": 3.2,
+  "depth": 4.0,
+  "joins": [
+   "wrist_gripper_body"
+  ],
+  "removed": []
+ },
+ {
+  "type": "screw",
+  "spec": "M2x6",
+  "d": 2,
+  "L": 6,
+  "link": "link4",
+  "p": [
+   20.2,
+   6.0,
+   27.0
+  ],
+  "n": [
+   -1,
+   0,
+   0
+  ],
+  "joins": [
+   "wrist_drive_hub",
+   "wrist_gripper_body"
+  ],
+  "removed": [],
+  "tapped": false,
+  "note": "",
+  "bench": false
+ },
+ {
+  "type": "insert",
+  "spec": "insert M2",
+  "d": 2,
+  "link": "link4",
+  "p": [
+   -13.9,
+   0,
+   49.9
+  ],
+  "n": [
+   0,
+   0,
+   -1
+  ],
+  "dia": 3.2,
+  "depth": 4.0,
+  "joins": [
+   "wrist_gripper_body"
+  ],
+  "removed": []
+ },
+ {
+  "type": "screw",
+  "spec": "M2x6",
+  "d": 2,
+  "L": 6,
+  "link": "link4",
+  "p": [
+   -13.9,
+   0,
+   52.4
+  ],
+  "n": [
+   0,
+   0,
+   -1
+  ],
+  "joins": [
+   "servo_SG90",
+   "wrist_gripper_body"
+  ],
+  "removed": [
+   "gripper_rail_left",
+   "gripper_rail_right",
+   "finger_left",
+   "finger_right",
+   "gripper_top_plate",
+   "servo_horn_SG90"
+  ],
+  "tapped": false,
+  "note": "SG90 tab screws",
+  "bench": false
+ },
+ {
+  "type": "insert",
+  "spec": "insert M2",
+  "d": 2,
+  "link": "link4",
+  "p": [
+   13.9,
+   0,
+   49.9
+  ],
+  "n": [
+   0,
+   0,
+   -1
+  ],
+  "dia": 3.2,
+  "depth": 4.0,
+  "joins": [
+   "wrist_gripper_body"
+  ],
+  "removed": []
+ },
+ {
+  "type": "screw",
+  "spec": "M2x6",
+  "d": 2,
+  "L": 6,
+  "link": "link4",
+  "p": [
+   13.9,
+   0,
+   52.4
+  ],
+  "n": [
+   0,
+   0,
+   -1
+  ],
+  "joins": [
+   "servo_SG90",
+   "wrist_gripper_body"
+  ],
+  "removed": [
+   "gripper_rail_left",
+   "gripper_rail_right",
+   "finger_left",
+   "finger_right",
+   "gripper_top_plate",
+   "servo_horn_SG90"
+  ],
+  "tapped": false,
+  "note": "SG90 tab screws",
+  "bench": false
+ },
+ {
+  "type": "insert",
+  "spec": "insert M2",
+  "d": 2,
+  "link": "link4",
+  "p": [
+   -19.5,
+   -11.0,
+   62.7
+  ],
+  "n": [
+   0,
+   0,
+   -1
+  ],
+  "dia": 3.2,
+  "depth": 4.0,
+  "joins": [
+   "wrist_gripper_body"
+  ],
+  "removed": []
+ },
+ {
+  "type": "screw",
+  "spec": "M2x10",
+  "d": 2,
+  "L": 10,
+  "link": "link4",
+  "p": [
+   -19.5,
+   -11.0,
+   69.7
+  ],
+  "n": [
+   0,
+   0,
+   -1
+  ],
+  "joins": [
+   "gripper_rail_left",
+   "gripper_top_plate",
+   "wrist_gripper_body"
+  ],
+  "removed": [],
+  "tapped": false,
+  "note": "",
+  "bench": false
+ },
+ {
+  "type": "insert",
+  "spec": "insert M2",
+  "d": 2,
+  "link": "link4",
+  "p": [
+   -19.5,
+   11.0,
+   62.7
+  ],
+  "n": [
+   0,
+   0,
+   -1
+  ],
+  "dia": 3.2,
+  "depth": 4.0,
+  "joins": [
+   "wrist_gripper_body"
+  ],
+  "removed": []
+ },
+ {
+  "type": "screw",
+  "spec": "M2x10",
+  "d": 2,
+  "L": 10,
+  "link": "link4",
+  "p": [
+   -19.5,
+   11.0,
+   69.7
+  ],
+  "n": [
+   0,
+   0,
+   -1
+  ],
+  "joins": [
+   "gripper_rail_left",
+   "gripper_top_plate",
+   "wrist_gripper_body"
+  ],
+  "removed": [],
+  "tapped": false,
+  "note": "",
+  "bench": false
+ },
+ {
+  "type": "insert",
+  "spec": "insert M2",
+  "d": 2,
+  "link": "link4",
+  "p": [
+   19.5,
+   -11.0,
+   62.7
+  ],
+  "n": [
+   0,
+   0,
+   -1
+  ],
+  "dia": 3.2,
+  "depth": 4.0,
+  "joins": [
+   "wrist_gripper_body"
+  ],
+  "removed": []
+ },
+ {
+  "type": "screw",
+  "spec": "M2x10",
+  "d": 2,
+  "L": 10,
+  "link": "link4",
+  "p": [
+   19.5,
+   -11.0,
+   69.7
+  ],
+  "n": [
+   0,
+   0,
+   -1
+  ],
+  "joins": [
+   "gripper_rail_right",
+   "gripper_top_plate",
+   "wrist_gripper_body"
+  ],
+  "removed": [],
+  "tapped": false,
+  "note": "",
+  "bench": false
+ },
+ {
+  "type": "insert",
+  "spec": "insert M2",
+  "d": 2,
+  "link": "link4",
+  "p": [
+   19.5,
+   11.0,
+   62.7
+  ],
+  "n": [
+   0,
+   0,
+   -1
+  ],
+  "dia": 3.2,
+  "depth": 4.0,
+  "joins": [
+   "wrist_gripper_body"
+  ],
+  "removed": []
+ },
+ {
+  "type": "screw",
+  "spec": "M2x10",
+  "d": 2,
+  "L": 10,
+  "link": "link4",
+  "p": [
+   19.5,
+   11.0,
+   69.7
+  ],
+  "n": [
+   0,
+   0,
+   -1
+  ],
+  "joins": [
+   "gripper_rail_right",
+   "gripper_top_plate",
+   "wrist_gripper_body"
+  ],
+  "removed": [],
+  "tapped": false,
+  "note": "",
+  "bench": false
+ },
+ {
+  "type": "screw",
+  "spec": "M2x6",
+  "d": 2,
+  "L": 6,
+  "link": "link4",
+  "p": [
+   11.824555320336756,
+   9.0,
+   60.900000000000006
+  ],
+  "n": [
+   0,
+   0,
+   1
+  ],
+  "joins": [
+   "servo_horn_SG90"
+  ],
+  "removed": [],
+  "tapped": true,
+  "note": "finger drive pin: screwed into the trimmed horn from below, before the horn goes on",
+  "bench": true
+ },
+ {
+  "type": "screw",
+  "spec": "M2x6",
+  "d": 2,
+  "L": 6,
+  "link": "link4",
+  "p": [
+   -0.8245553203367573,
+   -9.0,
+   60.900000000000006
+  ],
+  "n": [
+   0,
+   0,
+   1
+  ],
+  "joins": [
+   "servo_horn_SG90"
+  ],
+  "removed": [],
+  "tapped": true,
+  "note": "finger drive pin: screwed into the trimmed horn from below, before the horn goes on",
+  "bench": true
+ },
+ {
+  "type": "screw",
+  "spec": "M2x4",
+  "d": 2,
+  "L": 4,
+  "link": "link4",
+  "p": [
+   5.5,
+   0.0,
+   62.400000000000006
+  ],
+  "n": [
+   0,
+   0,
+   -1
+  ],
+  "joins": [
+   "servo_horn_SG90",
+   "servo_SG90"
+  ],
+  "removed": [
+   "gripper_rail_left",
+   "gripper_rail_right",
+   "finger_left",
+   "finger_right",
+   "gripper_top_plate"
+  ],
+  "tapped": true,
+  "note": "horn screw from the SG90 bag",
+  "bench": false
+ },
+ {
+  "type": "insert",
+  "spec": "insert M2",
+  "d": 2,
+  "link": "base_link",
+  "p": [
+   -1.406966609728316,
+   22.67841363409508,
+   12.55
+  ],
+  "n": [
+   -0.0,
+   -0.0,
+   -1.0
+  ],
+  "dia": 3.2,
+  "depth": 4.0,
+  "joins": [
+   "base_bottom"
+  ],
+  "removed": []
+ },
+ {
+  "type": "screw",
+  "spec": "M2x6",
+  "d": 2,
+  "L": 6,
+  "link": "base_link",
+  "p": [
+   -1.406966609728316,
+   22.67841363409508,
+   15.55
+  ],
+  "n": [
+   -0.0,
+   -0.0,
+   -1.0
+  ],
+  "joins": [
+   "endstop_J1_holder",
+   "base_bottom"
+  ],
+  "removed": [],
+  "tapped": false,
+  "note": "switch first into the pocket (legs bent out, wires soldered), then screw the module down",
+  "bench": true
+ },
+ {
+  "type": "insert",
+  "spec": "insert M2",
+  "d": 2,
+  "link": "link1",
+  "p": [
+   -28.0,
+   -7.7,
+   8.5
+  ],
+  "n": [
+   -0.0,
+   -0.0,
+   -1.0
+  ],
+  "dia": 3.2,
+  "depth": 4.0,
+  "joins": [
+   "turret"
+  ],
+  "removed": []
+ },
+ {
+  "type": "screw",
+  "spec": "M2x6",
+  "d": 2,
+  "L": 6,
+  "link": "link1",
+  "p": [
+   -28.0,
+   -7.7,
+   11.5
+  ],
+  "n": [
+   -0.0,
+   -0.0,
+   -1.0
+  ],
+  "joins": [
+   "endstop_J2_holder",
+   "turret"
+  ],
+  "removed": [],
+  "tapped": false,
+  "note": "switch first into the pocket (legs bent out, wires soldered), then screw the module down",
+  "bench": false
+ },
+ {
+  "type": "insert",
+  "spec": "insert M2",
+  "d": 2,
+  "link": "link3",
+  "p": [
+   -13.5,
+   20.5,
+   61.650000000000006
+  ],
+  "n": [
+   -0.0,
+   -0.0,
+   -1.0
+  ],
+  "dia": 3.2,
+  "depth": 4.0,
+  "joins": [
+   "forearm"
+  ],
+  "removed": []
+ },
+ {
+  "type": "screw",
+  "spec": "M2x6",
+  "d": 2,
+  "L": 6,
+  "link": "link3",
+  "p": [
+   -13.5,
+   20.5,
+   64.65
+  ],
+  "n": [
+   -0.0,
+   -0.0,
+   -1.0
+  ],
+  "joins": [
+   "endstop_J4_holder",
+   "forearm"
+  ],
+  "removed": [],
+  "tapped": false,
+  "note": "switch first into the pocket (legs bent out, wires soldered), then screw the module down",
+  "bench": false
+ },
+ {
+  "type": "insert",
+  "spec": "insert M2",
+  "d": 2,
+  "link": "desk",
+  "p": [
+   71.5,
+   280.0,
+   20.0
+  ],
+  "n": [
+   1,
+   0,
+   0
+  ],
+  "dia": 3.2,
+  "depth": 3.0,
+  "joins": [
+   "stand"
+  ],
+  "removed": []
+ },
+ {
+  "type": "insert",
+  "spec": "insert M2",
+  "d": 2,
+  "link": "desk",
+  "p": [
+   88.5,
+   280.0,
+   20.0
+  ],
+  "n": [
+   -1,
+   0,
+   0
+  ],
+  "dia": 3.2,
+  "depth": 3.0,
+  "joins": [
+   "stand"
+  ],
+  "removed": []
+ },
+ {
+  "type": "insert",
+  "spec": "insert M2",
+  "d": 2,
+  "link": "desk",
+  "p": [
+   71.5,
+   280.0,
+   170.0
+  ],
+  "n": [
+   1,
+   0,
+   0
+  ],
+  "dia": 3.2,
+  "depth": 3.0,
+  "joins": [
+   "stand"
+  ],
+  "removed": []
+ },
+ {
+  "type": "insert",
+  "spec": "insert M2",
+  "d": 2,
+  "link": "desk",
+  "p": [
+   88.5,
+   280.0,
+   170.0
+  ],
+  "n": [
+   -1,
+   0,
+   0
+  ],
+  "dia": 3.2,
+  "depth": 3.0,
+  "joins": [
+   "stand"
+  ],
+  "removed": []
+ },
+ {
+  "type": "screw",
+  "spec": "M2x5",
+  "d": 2,
+  "L": 5,
+  "link": "desk",
+  "p": [
+   69.0,
+   280.0,
+   20.0
+  ],
+  "n": [
+   1,
+   0,
+   0
+  ],
+  "joins": [
+   "stand"
+  ],
+  "removed": [],
+  "tapped": false,
+  "note": "",
+  "bench": false
+ },
+ {
+  "type": "screw",
+  "spec": "M2x5",
+  "d": 2,
+  "L": 5,
+  "link": "desk",
+  "p": [
+   91.0,
+   280.0,
+   20.0
+  ],
+  "n": [
+   -1,
+   0,
+   0
+  ],
+  "joins": [
+   "stand"
+  ],
+  "removed": [],
+  "tapped": false,
+  "note": "",
+  "bench": false
+ },
+ {
+  "type": "insert",
+  "spec": "insert M2",
+  "d": 2,
+  "link": "desk",
+  "p": [
+   71.5,
+   280.0,
+   320.0
+  ],
+  "n": [
+   1,
+   0,
+   0
+  ],
+  "dia": 3.2,
+  "depth": 3.0,
+  "joins": [
+   "stand"
+  ],
+  "removed": []
+ },
+ {
+  "type": "insert",
+  "spec": "insert M2",
+  "d": 2,
+  "link": "desk",
+  "p": [
+   88.5,
+   280.0,
+   320.0
+  ],
+  "n": [
+   -1,
+   0,
+   0
+  ],
+  "dia": 3.2,
+  "depth": 3.0,
+  "joins": [
+   "stand"
+  ],
+  "removed": []
+ },
+ {
+  "type": "screw",
+  "spec": "M2x5",
+  "d": 2,
+  "L": 5,
+  "link": "desk",
+  "p": [
+   69.0,
+   280.0,
+   170.0
+  ],
+  "n": [
+   1,
+   0,
+   0
+  ],
+  "joins": [
+   "stand"
+  ],
+  "removed": [],
+  "tapped": false,
+  "note": "",
+  "bench": false
+ },
+ {
+  "type": "screw",
+  "spec": "M2x5",
+  "d": 2,
+  "L": 5,
+  "link": "desk",
+  "p": [
+   91.0,
+   280.0,
+   170.0
+  ],
+  "n": [
+   -1,
+   0,
+   0
+  ],
+  "joins": [
+   "stand"
+  ],
+  "removed": [],
+  "tapped": false,
+  "note": "",
+  "bench": false
+ },
+ {
+  "type": "insert",
+  "spec": "insert M2",
+  "d": 2,
+  "link": "desk",
+  "p": [
+   71.5,
+   280.0,
+   470.0
+  ],
+  "n": [
+   1,
+   0,
+   0
+  ],
+  "dia": 3.2,
+  "depth": 3.0,
+  "joins": [
+   "stand"
+  ],
+  "removed": []
+ },
+ {
+  "type": "insert",
+  "spec": "insert M2",
+  "d": 2,
+  "link": "desk",
+  "p": [
+   88.5,
+   280.0,
+   470.0
+  ],
+  "n": [
+   -1,
+   0,
+   0
+  ],
+  "dia": 3.2,
+  "depth": 3.0,
+  "joins": [
+   "stand"
+  ],
+  "removed": []
+ },
+ {
+  "type": "screw",
+  "spec": "M2x5",
+  "d": 2,
+  "L": 5,
+  "link": "desk",
+  "p": [
+   69.0,
+   280.0,
+   320.0
+  ],
+  "n": [
+   1,
+   0,
+   0
+  ],
+  "joins": [
+   "stand"
+  ],
+  "removed": [],
+  "tapped": false,
+  "note": "",
+  "bench": false
+ },
+ {
+  "type": "screw",
+  "spec": "M2x5",
+  "d": 2,
+  "L": 5,
+  "link": "desk",
+  "p": [
+   91.0,
+   280.0,
+   320.0
+  ],
+  "n": [
+   -1,
+   0,
+   0
+  ],
+  "joins": [
+   "stand"
+  ],
+  "removed": [],
+  "tapped": false,
+  "note": "",
+  "bench": false
+ },
+ {
+  "type": "screw",
+  "spec": "M2x5",
+  "d": 2,
+  "L": 5,
+  "link": "desk",
+  "p": [
+   69.0,
+   280.0,
+   470.0
+  ],
+  "n": [
+   1,
+   0,
+   0
+  ],
+  "joins": [
+   "stand"
+  ],
+  "removed": [],
+  "tapped": false,
+  "note": "",
+  "bench": false
+ },
+ {
+  "type": "screw",
+  "spec": "M2x5",
+  "d": 2,
+  "L": 5,
+  "link": "desk",
+  "p": [
+   91.0,
+   280.0,
+   470.0
+  ],
+  "n": [
+   -1,
+   0,
+   0
+  ],
+  "joins": [
+   "stand"
+  ],
+  "removed": [],
+  "tapped": false,
+  "note": "",
+  "bench": false
+ },
+ {
+  "type": "insert",
+  "spec": "insert M2",
+  "d": 2,
+  "link": "desk",
+  "p": [
+   71.5,
+   259.0,
+   480.0
+  ],
+  "n": [
+   1,
+   0,
+   0
+  ],
+  "dia": 3.2,
+  "depth": 3.0,
+  "joins": [
+   "stand"
+  ],
+  "removed": []
+ },
+ {
+  "type": "insert",
+  "spec": "insert M2",
+  "d": 2,
+  "link": "desk",
+  "p": [
+   88.5,
+   259.0,
+   480.0
+  ],
+  "n": [
+   -1,
+   0,
+   0
+  ],
+  "dia": 3.2,
+  "depth": 3.0,
+  "joins": [
+   "stand"
+  ],
+  "removed": []
+ },
+ {
+  "type": "insert",
+  "spec": "insert M2",
+  "d": 2,
+  "link": "desk",
+  "p": [
+   71.5,
+   124.0,
+   480.0
+  ],
+  "n": [
+   1,
+   0,
+   0
+  ],
+  "dia": 3.2,
+  "depth": 3.0,
+  "joins": [
+   "stand"
+  ],
+  "removed": []
+ },
+ {
+  "type": "insert",
+  "spec": "insert M2",
+  "d": 2,
+  "link": "desk",
+  "p": [
+   88.5,
+   124.0,
+   480.0
+  ],
+  "n": [
+   -1,
+   0,
+   0
+  ],
+  "dia": 3.2,
+  "depth": 3.0,
+  "joins": [
+   "stand"
+  ],
+  "removed": []
+ },
+ {
+  "type": "screw",
+  "spec": "M2x5",
+  "d": 2,
+  "L": 5,
+  "link": "desk",
+  "p": [
+   69.0,
+   259.0,
+   480.0
+  ],
+  "n": [
+   1,
+   0,
+   0
+  ],
+  "joins": [
+   "stand"
+  ],
+  "removed": [],
+  "tapped": false,
+  "note": "",
+  "bench": false
+ },
+ {
+  "type": "screw",
+  "spec": "M2x5",
+  "d": 2,
+  "L": 5,
+  "link": "desk",
+  "p": [
+   91.0,
+   259.0,
+   480.0
+  ],
+  "n": [
+   -1,
+   0,
+   0
+  ],
+  "joins": [
+   "stand"
+  ],
+  "removed": [],
+  "tapped": false,
+  "note": "",
+  "bench": false
+ },
+ {
+  "type": "screw",
+  "spec": "M2x5",
+  "d": 2,
+  "L": 5,
+  "link": "desk",
+  "p": [
+   69.0,
+   9.0,
+   480.0
+  ],
+  "n": [
+   1,
+   0,
+   0
+  ],
+  "joins": [
+   "stand"
+  ],
+  "removed": [],
+  "tapped": false,
+  "note": "",
+  "bench": false
+ },
+ {
+  "type": "screw",
+  "spec": "M2x5",
+  "d": 2,
+  "L": 5,
+  "link": "desk",
+  "p": [
+   91.0,
+   9.0,
+   480.0
+  ],
+  "n": [
+   -1,
+   0,
+   0
+  ],
+  "joins": [
+   "stand"
+  ],
+  "removed": [],
+  "tapped": false,
+  "note": "",
+  "bench": false
+ },
+ {
+  "type": "screw",
+  "spec": "M2x5",
+  "d": 2,
+  "L": 5,
+  "link": "desk",
+  "p": [
+   69.0,
+   124.0,
+   480.0
+  ],
+  "n": [
+   1,
+   0,
+   0
+  ],
+  "joins": [
+   "stand"
+  ],
+  "removed": [],
+  "tapped": false,
+  "note": "",
+  "bench": false
+ },
+ {
+  "type": "screw",
+  "spec": "M2x5",
+  "d": 2,
+  "L": 5,
+  "link": "desk",
+  "p": [
+   91.0,
+   124.0,
+   480.0
+  ],
+  "n": [
+   -1,
+   0,
+   0
+  ],
+  "joins": [
+   "stand"
+  ],
+  "removed": [],
+  "tapped": false,
+  "note": "",
+  "bench": false
+ },
+ {
+  "type": "insert",
+  "spec": "insert M2",
+  "d": 2,
+  "link": "desk",
+  "p": [
+   71.5,
+   9.0,
+   480.0
+  ],
+  "n": [
+   1,
+   0,
+   0
+  ],
+  "dia": 3.2,
+  "depth": 3.0,
+  "joins": [
+   "stand"
+  ],
+  "removed": []
+ },
+ {
+  "type": "insert",
+  "spec": "insert M2",
+  "d": 2,
+  "link": "desk",
+  "p": [
+   88.5,
+   9.0,
+   480.0
+  ],
+  "n": [
+   -1,
+   0,
+   0
+  ],
+  "dia": 3.2,
+  "depth": 3.0,
+  "joins": [
+   "stand"
+  ],
+  "removed": []
+ },
+ {
+  "type": "insert",
+  "spec": "insert M3",
+  "d": 3,
+  "link": "desk",
+  "p": [
+   72.7,
+   -10.0,
+   461.0
+  ],
+  "n": [
+   1,
+   0,
+   0
+  ],
+  "dia": 4.0,
+  "depth": 5.7,
+  "joins": [
+   "cam_tilt_plate"
+  ],
+  "removed": []
+ },
+ {
+  "type": "screw",
+  "spec": "M3x10",
+  "d": 3,
+  "L": 10,
+  "link": "desk",
+  "p": [
+   67.5,
+   -10.0,
+   461.0
+  ],
+  "n": [
+   1,
+   0,
+   0
+  ],
+  "joins": [
+   "cam_head_hinge",
+   "cam_tilt_plate"
+  ],
+  "removed": [],
+  "tapped": false,
+  "note": "tighten until the camera holds its tilt",
+  "bench": false
+ },
+ {
+  "type": "insert",
+  "spec": "insert M3",
+  "d": 3,
+  "link": "desk",
+  "p": [
+   87.3,
+   -10.0,
+   461.0
+  ],
+  "n": [
+   -1,
+   0,
+   0
+  ],
+  "dia": 4.0,
+  "depth": 5.7,
+  "joins": [
+   "cam_tilt_plate"
+  ],
+  "removed": []
+ },
+ {
+  "type": "screw",
+  "spec": "M3x10",
+  "d": 3,
+  "L": 10,
+  "link": "desk",
+  "p": [
+   92.5,
+   -10.0,
+   461.0
+  ],
+  "n": [
+   -1,
+   0,
+   0
+  ],
+  "joins": [
+   "cam_head_hinge",
+   "cam_tilt_plate"
+  ],
+  "removed": [],
+  "tapped": false,
+  "note": "tighten until the camera holds its tilt",
+  "bench": false
+ }
+]

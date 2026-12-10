@@ -1,0 +1,10 @@
+{
+ "autodeskProduct": "Fusion",
+ "type": "script",
+ "author": "MINI-01",
+ "description": {
+  "": "Make MINI-01 movable: rigid groups per link + joints"
+ },
+ "supportedOS": "windows|mac",
+ "editEnabled": true
+}

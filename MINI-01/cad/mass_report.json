@@ -1,0 +1,952 @@
+{
+ "parts": {
+  "base_shell": {
+   "link": "base_link",
+   "kind": "print",
+   "volume_mm3": 38050.3,
+   "mass_g": 30.67,
+   "com_mm": [
+    0.56,
+    -0.0,
+    19.46
+   ]
+  },
+  "base_bottom": {
+   "link": "base_link",
+   "kind": "print",
+   "volume_mm3": 20989.3,
+   "mass_g": 16.92,
+   "com_mm": [
+    -0.43,
+    1.37,
+    1.9
+   ]
+  },
+  "motor_J1_28BYJ48": {
+   "link": "base_link",
+   "kind": "motor",
+   "volume_mm3": 12583.5,
+   "mass_g": 30.0,
+   "com_mm": [
+    -27.79,
+    -0.0,
+    13.8
+   ]
+  },
+  "gear_J1_pinion_12T": {
+   "link": "base_link",
+   "kind": "print",
+   "volume_mm3": 269.0,
+   "mass_g": 0.22,
+   "com_mm": [
+    -19.2,
+    -0.0,
+    29.5
+   ]
+  },
+  "pcb_base_595_drivers": {
+   "link": "base_link",
+   "kind": "buy",
+   "volume_mm3": 2019.0,
+   "mass_g": 14.0,
+   "com_mm": [
+    21.0,
+    0.0,
+    15.0
+   ]
+  },
+  "turret": {
+   "link": "link1",
+   "kind": "print",
+   "volume_mm3": 74205.4,
+   "mass_g": 59.81,
+   "com_mm": [
+    0.08,
+    -0.15,
+    30.61
+   ]
+  },
+  "j1_retainer_washer": {
+   "link": "link1",
+   "kind": "print",
+   "volume_mm3": 887.4,
+   "mass_g": 0.72,
+   "com_mm": [
+    0.29,
+    -0.17,
+    -4.72
+   ]
+  },
+  "plate_J2L_motor": {
+   "link": "link1",
+   "kind": "print",
+   "volume_mm3": 10465.0,
+   "mass_g": 8.43,
+   "com_mm": [
+    -0.26,
+    -31.9,
+    34.61
+   ]
+  },
+  "plate_J2R_motor": {
+   "link": "link1",
+   "kind": "print",
+   "volume_mm3": 10465.0,
+   "mass_g": 8.43,
+   "com_mm": [
+    -0.26,
+    31.9,
+    34.61
+   ]
+  },
+  "cap_J2L_drum": {
+   "link": "link1",
+   "kind": "print",
+   "volume_mm3": 6406.8,
+   "mass_g": 5.16,
+   "com_mm": [
+    0.0,
+    -53.6,
+    34.0
+   ]
+  },
+  "cap_J2R_drum": {
+   "link": "link1",
+   "kind": "print",
+   "volume_mm3": 6406.8,
+   "mass_g": 5.16,
+   "com_mm": [
+    0.0,
+    53.6,
+    34.0
+   ]
+  },
+  "keeper_J2L_pin": {
+   "link": "link1",
+   "kind": "print",
+   "volume_mm3": 138.9,
+   "mass_g": 0.11,
+   "com_mm": [
+    0.0,
+    -21.87,
+    41.31
+   ]
+  },
+  "keeper_J2R_pin": {
+   "link": "link1",
+   "kind": "print",
+   "volume_mm3": 138.9,
+   "mass_g": 0.11,
+   "com_mm": [
+    0.0,
+    21.87,
+    41.31
+   ]
+  },
+  "motor_J2L_24BYJ48": {
+   "link": "link1",
+   "kind": "motor",
+   "volume_mm3": 8994.2,
+   "mass_g": 16.0,
+   "com_mm": [
+    5.2,
+    -42.76,
+    27.2
+   ]
+  },
+  "motor_J2R_24BYJ48": {
+   "link": "link1",
+   "kind": "motor",
+   "volume_mm3": 8994.2,
+   "mass_g": 16.0,
+   "com_mm": [
+    5.2,
+    42.76,
+    27.2
+   ]
+  },
+  "gear_J2L_pinion_12T": {
+   "link": "link1",
+   "kind": "print",
+   "volume_mm3": 369.0,
+   "mass_g": 0.3,
+   "com_mm": [
+    5.2,
+    -26.7,
+    34.0
+   ]
+  },
+  "gear_J2R_pinion_12T": {
+   "link": "link1",
+   "kind": "print",
+   "volume_mm3": 369.0,
+   "mass_g": 0.3,
+   "com_mm": [
+    5.2,
+    26.7,
+    34.0
+   ]
+  },
+  "gear_J2L_36T_hub": {
+   "link": "link1",
+   "kind": "print",
+   "volume_mm3": 4438.7,
+   "mass_g": 3.58,
+   "com_mm": [
+    -14.0,
+    -25.33,
+    34.0
+   ]
+  },
+  "gear_J2R_36T_hub": {
+   "link": "link1",
+   "kind": "print",
+   "volume_mm3": 4438.7,
+   "mass_g": 3.58,
+   "com_mm": [
+    -14.0,
+    25.33,
+    34.0
+   ]
+  },
+  "gear_J2L_12T_m1": {
+   "link": "link1",
+   "kind": "print",
+   "volume_mm3": 683.9,
+   "mass_g": 0.55,
+   "com_mm": [
+    -14.0,
+    -10.4,
+    34.0
+   ]
+  },
+  "gear_J2R_12T_m1": {
+   "link": "link1",
+   "kind": "print",
+   "volume_mm3": 683.9,
+   "mass_g": 0.55,
+   "com_mm": [
+    -14.0,
+    10.4,
+    34.0
+   ]
+  },
+  "pin_J2_hollow_cable_axle": {
+   "link": "link1",
+   "kind": "print",
+   "volume_mm3": 1809.1,
+   "mass_g": 1.0,
+   "com_mm": [
+    -0.0,
+    -0.4,
+    33.92
+   ]
+  },
+  "upper_arm": {
+   "link": "link2",
+   "kind": "print",
+   "volume_mm3": 53915.2,
+   "mass_g": 43.46,
+   "com_mm": [
+    0.05,
+    -6.52,
+    35.14
+   ]
+  },
+  "cap_J3_drum": {
+   "link": "link2",
+   "kind": "print",
+   "volume_mm3": 4385.2,
+   "mass_g": 3.53,
+   "com_mm": [
+    -0.0,
+    -41.9,
+    80.0
+   ]
+  },
+  "motor_J3_24BYJ48": {
+   "link": "link2",
+   "kind": "motor",
+   "volume_mm3": 8994.2,
+   "mass_g": 16.0,
+   "com_mm": [
+    9.06,
+    -28.56,
+    82.26
+   ]
+  },
+  "gear_J3_pinion_12T": {
+   "link": "link2",
+   "kind": "print",
+   "volume_mm3": 307.5,
+   "mass_g": 0.25,
+   "com_mm": [
+    2.26,
+    -13.5,
+    82.26
+   ]
+  },
+  "gear_J3_compound_24T_12T": {
+   "link": "link2",
+   "kind": "print",
+   "volume_mm3": 1711.3,
+   "mass_g": 1.38,
+   "com_mm": [
+    -7.92,
+    -12.44,
+    72.08
+   ]
+  },
+  "pin_J3_hollow_cable_axle": {
+   "link": "link2",
+   "kind": "print",
+   "volume_mm3": 1285.4,
+   "mass_g": 1.0,
+   "com_mm": [
+    -0.11,
+    10.86,
+    79.98
+   ]
+  },
+  "forearm": {
+   "link": "link3",
+   "kind": "print",
+   "volume_mm3": 22372.9,
+   "mass_g": 18.03,
+   "com_mm": [
+    -0.83,
+    0.36,
+    40.5
+   ]
+  },
+  "lid_J4_motor": {
+   "link": "link3",
+   "kind": "print",
+   "volume_mm3": 2284.5,
+   "mass_g": 1.84,
+   "com_mm": [
+    14.5,
+    0.0,
+    72.3
+   ]
+  },
+  "motor_J4_24BYJ48": {
+   "link": "link3",
+   "kind": "motor",
+   "volume_mm3": 8994.2,
+   "mass_g": 16.0,
+   "com_mm": [
+    4.64,
+    0.0,
+    73.2
+   ]
+  },
+  "esp_clamp_left": {
+   "link": "link3",
+   "kind": "print",
+   "volume_mm3": 97.3,
+   "mass_g": 0.08,
+   "com_mm": [
+    -16.28,
+    39.35,
+    -5.95
+   ]
+  },
+  "esp_clamp_right": {
+   "link": "link3",
+   "kind": "print",
+   "volume_mm3": 97.3,
+   "mass_g": 0.08,
+   "com_mm": [
+    16.28,
+    39.35,
+    -5.95
+   ]
+  },
+  "pcb_freenove_esp32s3_cam": {
+   "link": "link3",
+   "kind": "buy",
+   "volume_mm3": 5072.6,
+   "mass_g": 12.0,
+   "com_mm": [
+    -0.0,
+    37.93,
+    25.4
+   ]
+  },
+  "cable_esp_dupont": {
+   "link": "link3",
+   "kind": "cable",
+   "volume_mm3": 4305.8,
+   "mass_g": 3.0,
+   "com_mm": [
+    -0.0,
+    25.85,
+    23.4
+   ]
+  },
+  "camera_wrist_OV2640": {
+   "link": "link3",
+   "kind": "buy",
+   "volume_mm3": 468.1,
+   "mass_g": 2.0,
+   "com_mm": [
+    0.0,
+    45.95,
+    38.15
+   ]
+  },
+  "esp_frame": {
+   "link": "link3",
+   "kind": "print",
+   "volume_mm3": 13678.0,
+   "mass_g": 11.02,
+   "com_mm": [
+    0.0,
+    26.48,
+    25.3
+   ]
+  },
+  "pcb_forearm_595_npn": {
+   "link": "link3",
+   "kind": "buy",
+   "volume_mm3": 705.5,
+   "mass_g": 6.0,
+   "com_mm": [
+    -10.8,
+    -0.03,
+    41.44
+   ]
+  },
+  "pcb_mpu6050": {
+   "link": "link3",
+   "kind": "buy",
+   "volume_mm3": 539.6,
+   "mass_g": 2.0,
+   "com_mm": [
+    11.8,
+    -0.0,
+    29.85
+   ]
+  },
+  "wrist_drive_hub": {
+   "link": "link4",
+   "kind": "print",
+   "volume_mm3": 1689.8,
+   "mass_g": 1.36,
+   "com_mm": [
+    18.95,
+    -0.0,
+    14.45
+   ]
+  },
+  "wrist_gripper_body": {
+   "link": "link4",
+   "kind": "print",
+   "volume_mm3": 33617.0,
+   "mass_g": 27.1,
+   "com_mm": [
+    -1.22,
+    -0.03,
+    38.76
+   ]
+  },
+  "servo_SG90": {
+   "link": "link4",
+   "kind": "motor",
+   "volume_mm3": 6825.9,
+   "mass_g": 9.0,
+   "com_mm": [
+    0.2,
+    -0.0,
+    46.03
+   ]
+  },
+  "servo_horn_SG90": {
+   "link": "link4",
+   "kind": "buy",
+   "volume_mm3": 229.1,
+   "mass_g": 1.0,
+   "com_mm": [
+    5.5,
+    0.0,
+    61.34
+   ]
+  },
+  "gripper_top_plate": {
+   "link": "link4",
+   "kind": "print",
+   "volume_mm3": 2321.9,
+   "mass_g": 1.87,
+   "com_mm": [
+    -0.48,
+    0.0,
+    63.6
+   ]
+  },
+  "gripper_rail_left": {
+   "link": "link4",
+   "kind": "print",
+   "volume_mm3": 597.6,
+   "mass_g": 0.48,
+   "com_mm": [
+    -18.98,
+    0.0,
+    67.5
+   ]
+  },
+  "gripper_rail_right": {
+   "link": "link4",
+   "kind": "print",
+   "volume_mm3": 597.6,
+   "mass_g": 0.48,
+   "com_mm": [
+    18.98,
+    0.0,
+    67.5
+   ]
+  },
+  "finger_left": {
+   "link": "finger_l",
+   "kind": "print",
+   "volume_mm3": 1799.2,
+   "mass_g": 1.45,
+   "com_mm": [
+    -0.02,
+    -3.12,
+    10.37
+   ]
+  },
+  "finger_right": {
+   "link": "finger_r",
+   "kind": "print",
+   "volume_mm3": 1801.9,
+   "mass_g": 1.45,
+   "com_mm": [
+    -0.57,
+    3.12,
+    10.36
+   ]
+  },
+  "cable_base_bus_and_J2": {
+   "link": "base_link",
+   "kind": "cable",
+   "volume_mm3": 253.8,
+   "mass_g": 0.2,
+   "com_mm": [
+    4.6,
+    -0.0,
+    19.73
+   ]
+  },
+  "cable_turret_bus": {
+   "link": "link1",
+   "kind": "cable",
+   "volume_mm3": 443.2,
+   "mass_g": 0.36,
+   "com_mm": [
+    0.0,
+    10.99,
+    18.83
+   ]
+  },
+  "cable_turret_J2L_motor": {
+   "link": "link1",
+   "kind": "cable",
+   "volume_mm3": 334.4,
+   "mass_g": 0.27,
+   "com_mm": [
+    4.24,
+    -20.1,
+    7.59
+   ]
+  },
+  "cable_turret_J2R_motor": {
+   "link": "link1",
+   "kind": "cable",
+   "volume_mm3": 334.4,
+   "mass_g": 0.27,
+   "com_mm": [
+    4.24,
+    20.1,
+    7.59
+   ]
+  },
+  "cable_upper_arm_bus": {
+   "link": "link2",
+   "kind": "cable",
+   "volume_mm3": 643.4,
+   "mass_g": 0.52,
+   "com_mm": [
+    0.0,
+    5.75,
+    44.25
+   ]
+  },
+  "cable_upper_arm_J3_motor": {
+   "link": "link2",
+   "kind": "cable",
+   "volume_mm3": 357.8,
+   "mass_g": 0.29,
+   "com_mm": [
+    7.37,
+    -19.08,
+    49.9
+   ]
+  },
+  "cable_forearm_bus": {
+   "link": "link3",
+   "kind": "cable",
+   "volume_mm3": 346.3,
+   "mass_g": 0.28,
+   "com_mm": [
+    -0.0,
+    3.35,
+    23.88
+   ]
+  },
+  "cable_forearm_595": {
+   "link": "link3",
+   "kind": "cable",
+   "volume_mm3": 53.8,
+   "mass_g": 0.04,
+   "com_mm": [
+    -4.2,
+    -0.0,
+    31.0
+   ]
+  },
+  "cable_forearm_J4_motor": {
+   "link": "link3",
+   "kind": "cable",
+   "volume_mm3": 149.4,
+   "mass_g": 0.12,
+   "com_mm": [
+    0.0,
+    0.0,
+    46.2
+   ]
+  },
+  "cable_forearm_SG90": {
+   "link": "link3",
+   "kind": "cable",
+   "volume_mm3": 117.2,
+   "mass_g": 0.09,
+   "com_mm": [
+    -5.85,
+    -0.0,
+    60.19
+   ]
+  },
+  "cable_wrist_SG90": {
+   "link": "link4",
+   "kind": "cable",
+   "volume_mm3": 83.3,
+   "mass_g": 0.07,
+   "com_mm": [
+    -15.16,
+    0.0,
+    18.1
+   ]
+  },
+  "endstop_J1_holder": {
+   "link": "base_link",
+   "kind": "print",
+   "volume_mm3": 651.4,
+   "mass_g": 0.52,
+   "com_mm": [
+    -4.58,
+    14.82,
+    15.07
+   ]
+  },
+  "switch_J1_6x6": {
+   "link": "base_link",
+   "kind": "buy",
+   "volume_mm3": 144.4,
+   "mass_g": 0.12,
+   "com_mm": [
+    -6.41,
+    10.3,
+    14.51
+   ]
+  },
+  "cable_endstop_J1": {
+   "link": "base_link",
+   "kind": "cable",
+   "volume_mm3": 20.3,
+   "mass_g": 0.02,
+   "com_mm": [
+    1.47,
+    9.64,
+    14.08
+   ]
+  },
+  "endstop_J2_holder": {
+   "link": "link1",
+   "kind": "print",
+   "volume_mm3": 556.0,
+   "mass_g": 0.45,
+   "com_mm": [
+    -22.27,
+    -1.38,
+    11.16
+   ]
+  },
+  "switch_J2_6x6": {
+   "link": "link1",
+   "kind": "buy",
+   "volume_mm3": 144.4,
+   "mass_g": 0.12,
+   "com_mm": [
+    -23.6,
+    -0.0,
+    10.46
+   ]
+  },
+  "cable_endstop_J2": {
+   "link": "link1",
+   "kind": "cable",
+   "volume_mm3": 13.6,
+   "mass_g": 0.01,
+   "com_mm": [
+    -10.15,
+    -4.9,
+    8.75
+   ]
+  },
+  "endstop_J4_holder": {
+   "link": "link3",
+   "kind": "print",
+   "volume_mm3": 651.4,
+   "mass_g": 0.52,
+   "com_mm": [
+    -13.5,
+    12.02,
+    64.17
+   ]
+  },
+  "switch_J4_6x6": {
+   "link": "link3",
+   "kind": "buy",
+   "volume_mm3": 144.4,
+   "mass_g": 0.12,
+   "com_mm": [
+    -13.5,
+    7.15,
+    63.61
+   ]
+  },
+  "cable_endstop_J4": {
+   "link": "link3",
+   "kind": "cable",
+   "volume_mm3": 4.9,
+   "mass_g": 0.0,
+   "com_mm": [
+    -19.08,
+    6.21,
+    63.48
+   ]
+  },
+  "cam_stand_foot": {
+   "link": "desk",
+   "kind": "print",
+   "volume_mm3": 76585.1,
+   "mass_g": 61.73,
+   "com_mm": [
+    80.0,
+    280.84,
+    3.02
+   ]
+  },
+  "cam_mast_1": {
+   "link": "desk",
+   "kind": "print",
+   "volume_mm3": 33597.1,
+   "mass_g": 27.08,
+   "com_mm": [
+    80.0,
+    280.0,
+    100.45
+   ]
+  },
+  "cam_mast_2": {
+   "link": "desk",
+   "kind": "print",
+   "volume_mm3": 33597.1,
+   "mass_g": 27.08,
+   "com_mm": [
+    80.0,
+    280.0,
+    250.45
+   ]
+  },
+  "cam_mast_3": {
+   "link": "desk",
+   "kind": "print",
+   "volume_mm3": 33597.1,
+   "mass_g": 27.08,
+   "com_mm": [
+    80.0,
+    280.0,
+    400.45
+   ]
+  },
+  "cam_boom_corner": {
+   "link": "desk",
+   "kind": "print",
+   "volume_mm3": 10995.9,
+   "mass_g": 8.86,
+   "com_mm": [
+    80.0,
+    274.05,
+    479.21
+   ]
+  },
+  "cam_boom_1": {
+   "link": "desk",
+   "kind": "print",
+   "volume_mm3": 31393.5,
+   "mass_g": 25.3,
+   "com_mm": [
+    80.0,
+    186.63,
+    480.0
+   ]
+  },
+  "cam_boom_2": {
+   "link": "desk",
+   "kind": "print",
+   "volume_mm3": 24425.8,
+   "mass_g": 19.69,
+   "com_mm": [
+    80.0,
+    66.5,
+    480.0
+   ]
+  },
+  "cam_head_hinge": {
+   "link": "desk",
+   "kind": "print",
+   "volume_mm3": 11273.0,
+   "mass_g": 9.09,
+   "com_mm": [
+    80.0,
+    -4.18,
+    477.4
+   ]
+  },
+  "cam_tilt_plate": {
+   "link": "desk",
+   "kind": "print",
+   "volume_mm3": 11670.9,
+   "mass_g": 9.41,
+   "com_mm": [
+    80.0,
+    -10.0,
+    452.49
+   ]
+  },
+  "camera_top_placeholder": {
+   "link": "desk",
+   "kind": "buy",
+   "volume_mm3": 17252.4,
+   "mass_g": 40.0,
+   "com_mm": [
+    80.0,
+    -10.0,
+    441.76
+   ]
+  },
+  "hardware_base_link": {
+   "link": "base_link",
+   "kind": "hw",
+   "volume_mm3": 1729.7,
+   "mass_g": 13.66,
+   "com_mm": [
+    -2.31,
+    0.75,
+    7.93
+   ]
+  },
+  "hardware_link1": {
+   "link": "link1",
+   "kind": "hw",
+   "volume_mm3": 1213.9,
+   "mass_g": 9.59,
+   "com_mm": [
+    0.71,
+    -0.36,
+    27.52
+   ]
+  },
+  "hardware_link2": {
+   "link": "link2",
+   "kind": "hw",
+   "volume_mm3": 602.3,
+   "mass_g": 4.76,
+   "com_mm": [
+    -1.2,
+    -18.7,
+    77.71
+   ]
+  },
+  "hardware_link3": {
+   "link": "link3",
+   "kind": "hw",
+   "volume_mm3": 734.8,
+   "mass_g": 5.8,
+   "com_mm": [
+    3.39,
+    10.3,
+    43.19
+   ]
+  },
+  "hardware_link4": {
+   "link": "link4",
+   "kind": "hw",
+   "volume_mm3": 619.0,
+   "mass_g": 4.89,
+   "com_mm": [
+    4.41,
+    -0.0,
+    54.95
+   ]
+  },
+  "hardware_desk": {
+   "link": "desk",
+   "kind": "hw",
+   "volume_mm3": 1033.0,
+   "mass_g": 8.16,
+   "com_mm": [
+    80.0,
+    143.52,
+    382.69
+   ]
+  }
+ },
+ "params": {
+  "BASE_H": 26.0,
+  "SHOULDER_Z": 34.0,
+  "L1": 80.0,
+  "L2": 80.0,
+  "WRIST_TO_GRIP": 30.0,
+  "FZ": 64.7,
+  "TOP_CAM": [
+   80.0,
+   -10.0,
+   431.0
+  ],
+  "WRIST_CAM": [
+   0.0,
+   45.95,
+   36.0
+  ],
+  "GRIP_TRAVEL": 7.0,
+  "HOMING": {
+   "J1": -165.0,
+   "J2": -107.0,
+   "J4": 85.0
+  }
+ }
+}

@@ -1,0 +1,222 @@
+<mujoco model="mini01">
+  <compiler angle="radian" meshdir="meshes" autolimits="true"/>
+  <option timestep="0.002" integrator="implicitfast" cone="elliptic" impratio="10"/>
+  <default>
+    <default class="vis"><geom type="mesh" contype="0" conaffinity="0" group="2" density="0"/></default>
+    <default class="finger"><geom type="box" friction="1.2 0.02 0.001" condim="4" solref="0.004 1" group="3" rgba="0 0 0 0"/></default>
+    <joint damping="0.002" frictionloss="0.002" armature="0.0005"/>
+  </default>
+  <asset>
+    <mesh name="base_shell" file="base_shell.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="base_bottom" file="base_bottom.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="motor_J1_28BYJ48" file="motor_J1_28BYJ48.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="gear_J1_pinion_12T" file="gear_J1_pinion_12T.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="pcb_base_595_drivers" file="pcb_base_595_drivers.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="turret" file="turret.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="j1_retainer_washer" file="j1_retainer_washer.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="plate_J2L_motor" file="plate_J2L_motor.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="plate_J2R_motor" file="plate_J2R_motor.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="cap_J2L_drum" file="cap_J2L_drum.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="cap_J2R_drum" file="cap_J2R_drum.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="keeper_J2L_pin" file="keeper_J2L_pin.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="keeper_J2R_pin" file="keeper_J2R_pin.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="motor_J2L_24BYJ48" file="motor_J2L_24BYJ48.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="motor_J2R_24BYJ48" file="motor_J2R_24BYJ48.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="gear_J2L_pinion_12T" file="gear_J2L_pinion_12T.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="gear_J2R_pinion_12T" file="gear_J2R_pinion_12T.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="gear_J2L_36T_hub" file="gear_J2L_36T_hub.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="gear_J2R_36T_hub" file="gear_J2R_36T_hub.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="gear_J2L_12T_m1" file="gear_J2L_12T_m1.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="gear_J2R_12T_m1" file="gear_J2R_12T_m1.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="pin_J2_hollow_cable_axle" file="pin_J2_hollow_cable_axle.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="upper_arm" file="upper_arm.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="cap_J3_drum" file="cap_J3_drum.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="motor_J3_24BYJ48" file="motor_J3_24BYJ48.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="gear_J3_pinion_12T" file="gear_J3_pinion_12T.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="gear_J3_compound_24T_12T" file="gear_J3_compound_24T_12T.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="pin_J3_hollow_cable_axle" file="pin_J3_hollow_cable_axle.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="forearm" file="forearm.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="lid_J4_motor" file="lid_J4_motor.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="motor_J4_24BYJ48" file="motor_J4_24BYJ48.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="esp_clamp_left" file="esp_clamp_left.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="esp_clamp_right" file="esp_clamp_right.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="pcb_freenove_esp32s3_cam" file="pcb_freenove_esp32s3_cam.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="cable_esp_dupont" file="cable_esp_dupont.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="camera_wrist_OV2640" file="camera_wrist_OV2640.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="esp_frame" file="esp_frame.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="pcb_forearm_595_npn" file="pcb_forearm_595_npn.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="pcb_mpu6050" file="pcb_mpu6050.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="wrist_drive_hub" file="wrist_drive_hub.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="wrist_gripper_body" file="wrist_gripper_body.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="servo_SG90" file="servo_SG90.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="servo_horn_SG90" file="servo_horn_SG90.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="gripper_top_plate" file="gripper_top_plate.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="gripper_rail_left" file="gripper_rail_left.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="gripper_rail_right" file="gripper_rail_right.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="finger_left" file="finger_left.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="finger_right" file="finger_right.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="cable_base_bus_and_J2" file="cable_base_bus_and_J2.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="cable_turret_bus" file="cable_turret_bus.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="cable_turret_J2L_motor" file="cable_turret_J2L_motor.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="cable_turret_J2R_motor" file="cable_turret_J2R_motor.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="cable_upper_arm_bus" file="cable_upper_arm_bus.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="cable_upper_arm_J3_motor" file="cable_upper_arm_J3_motor.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="cable_forearm_bus" file="cable_forearm_bus.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="cable_forearm_595" file="cable_forearm_595.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="cable_forearm_J4_motor" file="cable_forearm_J4_motor.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="cable_forearm_SG90" file="cable_forearm_SG90.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="cable_wrist_SG90" file="cable_wrist_SG90.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="endstop_J1_holder" file="endstop_J1_holder.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="switch_J1_6x6" file="switch_J1_6x6.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="cable_endstop_J1" file="cable_endstop_J1.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="endstop_J2_holder" file="endstop_J2_holder.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="switch_J2_6x6" file="switch_J2_6x6.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="cable_endstop_J2" file="cable_endstop_J2.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="endstop_J4_holder" file="endstop_J4_holder.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="switch_J4_6x6" file="switch_J4_6x6.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="cable_endstop_J4" file="cable_endstop_J4.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="cam_stand_foot" file="cam_stand_foot.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="cam_mast_1" file="cam_mast_1.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="cam_mast_2" file="cam_mast_2.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="cam_mast_3" file="cam_mast_3.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="cam_boom_corner" file="cam_boom_corner.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="cam_boom_1" file="cam_boom_1.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="cam_boom_2" file="cam_boom_2.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="cam_head_hinge" file="cam_head_hinge.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="cam_tilt_plate" file="cam_tilt_plate.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="camera_top_placeholder" file="camera_top_placeholder.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="hardware_base_link" file="hardware_base_link.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="hardware_link1" file="hardware_link1.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="hardware_link2" file="hardware_link2.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="hardware_link3" file="hardware_link3.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="hardware_link4" file="hardware_link4.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="hardware_desk" file="hardware_desk.stl" scale="0.001 0.001 0.001"/>
+  </asset>
+  <worldbody>
+    <geom class="vis" mesh="cam_stand_foot" rgba="0.93 0.93 0.95 1"/>
+    <geom class="vis" mesh="cam_mast_1" rgba="0.93 0.93 0.95 1"/>
+    <geom class="vis" mesh="cam_mast_2" rgba="0.93 0.93 0.95 1"/>
+    <geom class="vis" mesh="cam_mast_3" rgba="0.93 0.93 0.95 1"/>
+    <geom class="vis" mesh="cam_boom_corner" rgba="0.93 0.93 0.95 1"/>
+    <geom class="vis" mesh="cam_boom_1" rgba="0.93 0.93 0.95 1"/>
+    <geom class="vis" mesh="cam_boom_2" rgba="0.93 0.93 0.95 1"/>
+    <geom class="vis" mesh="cam_head_hinge" rgba="0.93 0.93 0.95 1"/>
+    <geom class="vis" mesh="cam_tilt_plate" rgba="0.93 0.93 0.95 1"/>
+    <geom class="vis" mesh="camera_top_placeholder" rgba="0.08 0.42 0.24 1"/>
+    <geom class="vis" mesh="hardware_desk" rgba="0.12 0.12 0.13 1"/>
+    <camera name="top_cam" pos="0.0800 -0.0100 0.4310" xyaxes="0 -1 0 1 0 0" fovy="60"/>
+    <body name="base_link" pos="0 0 0">
+      <inertial pos="-0.00533887 0.00039909 0.0129971" quat="0.999991 -0.00133005 0.00367862 0.00177267" mass="0.10633" diaginertia="5.53069e-05 8.3803e-05 0.000123718"/>
+      <geom class="vis" mesh="base_shell" rgba="0.93 0.93 0.95 1"/>
+      <geom class="vis" mesh="base_bottom" rgba="0.30 0.31 0.35 1"/>
+      <geom class="vis" mesh="motor_J1_28BYJ48" rgba="0.22 0.36 0.72 1"/>
+      <geom class="vis" mesh="gear_J1_pinion_12T" rgba="0.95 0.45 0.10 1"/>
+      <geom class="vis" mesh="pcb_base_595_drivers" rgba="0.08 0.42 0.24 1"/>
+      <geom class="vis" mesh="cable_base_bus_and_J2" rgba="0.85 0.12 0.10 1"/>
+      <geom class="vis" mesh="endstop_J1_holder" rgba="0.93 0.93 0.95 1"/>
+      <geom class="vis" mesh="switch_J1_6x6" rgba="0.08 0.42 0.24 1"/>
+      <geom class="vis" mesh="cable_endstop_J1" rgba="0.85 0.12 0.10 1"/>
+      <geom class="vis" mesh="hardware_base_link" rgba="0.12 0.12 0.13 1"/>
+      <body name="link1" pos="0 0 0.026">
+        <joint name="joint1" axis="0 0 1" range="-2.7925 2.7925"/>
+        <inertial pos="0.00035384 -7.1041e-05 0.0302249" quat="0.514872 0.484147 -0.483861 -0.516127" mass="0.14086" diaginertia="7.18272e-05 0.000202771 0.000206677"/>
+        <geom class="vis" mesh="turret" rgba="0.93 0.93 0.95 1"/>
+        <geom class="vis" mesh="j1_retainer_washer" rgba="0.93 0.93 0.95 1"/>
+        <geom class="vis" mesh="plate_J2L_motor" rgba="0.93 0.93 0.95 1"/>
+        <geom class="vis" mesh="plate_J2R_motor" rgba="0.93 0.93 0.95 1"/>
+        <geom class="vis" mesh="cap_J2L_drum" rgba="0.30 0.31 0.35 1"/>
+        <geom class="vis" mesh="cap_J2R_drum" rgba="0.30 0.31 0.35 1"/>
+        <geom class="vis" mesh="keeper_J2L_pin" rgba="0.93 0.93 0.95 1"/>
+        <geom class="vis" mesh="keeper_J2R_pin" rgba="0.93 0.93 0.95 1"/>
+        <geom class="vis" mesh="motor_J2L_24BYJ48" rgba="0.22 0.36 0.72 1"/>
+        <geom class="vis" mesh="motor_J2R_24BYJ48" rgba="0.22 0.36 0.72 1"/>
+        <geom class="vis" mesh="gear_J2L_pinion_12T" rgba="0.95 0.45 0.10 1"/>
+        <geom class="vis" mesh="gear_J2R_pinion_12T" rgba="0.95 0.45 0.10 1"/>
+        <geom class="vis" mesh="gear_J2L_36T_hub" rgba="0.95 0.45 0.10 1"/>
+        <geom class="vis" mesh="gear_J2R_36T_hub" rgba="0.95 0.45 0.10 1"/>
+        <geom class="vis" mesh="gear_J2L_12T_m1" rgba="0.95 0.45 0.10 1"/>
+        <geom class="vis" mesh="gear_J2R_12T_m1" rgba="0.95 0.45 0.10 1"/>
+        <geom class="vis" mesh="pin_J2_hollow_cable_axle" rgba="0.72 0.72 0.74 1"/>
+        <geom class="vis" mesh="cable_turret_bus" rgba="0.85 0.12 0.10 1"/>
+        <geom class="vis" mesh="cable_turret_J2L_motor" rgba="0.85 0.12 0.10 1"/>
+        <geom class="vis" mesh="cable_turret_J2R_motor" rgba="0.85 0.12 0.10 1"/>
+        <geom class="vis" mesh="endstop_J2_holder" rgba="0.93 0.93 0.95 1"/>
+        <geom class="vis" mesh="switch_J2_6x6" rgba="0.08 0.42 0.24 1"/>
+        <geom class="vis" mesh="cable_endstop_J2" rgba="0.85 0.12 0.10 1"/>
+        <geom class="vis" mesh="hardware_link1" rgba="0.12 0.12 0.13 1"/>
+        <body name="link2" pos="0 0 0.034">
+          <joint name="joint2" axis="0 1 0" range="-1.8326 1.9373"/>
+          <inertial pos="0.00186753 -0.0138982 0.0524789" quat="0.68982 -0.0335177 0.678287 0.250902" mass="0.07119" diaginertia="2.14468e-05 0.0001169 0.000119261"/>
+          <geom class="vis" mesh="upper_arm" rgba="0.93 0.93 0.95 1"/>
+          <geom class="vis" mesh="cap_J3_drum" rgba="0.30 0.31 0.35 1"/>
+          <geom class="vis" mesh="motor_J3_24BYJ48" rgba="0.22 0.36 0.72 1"/>
+          <geom class="vis" mesh="gear_J3_pinion_12T" rgba="0.95 0.45 0.10 1"/>
+          <geom class="vis" mesh="gear_J3_compound_24T_12T" rgba="0.95 0.45 0.10 1"/>
+          <geom class="vis" mesh="pin_J3_hollow_cable_axle" rgba="0.72 0.72 0.74 1"/>
+          <geom class="vis" mesh="cable_upper_arm_bus" rgba="0.85 0.12 0.10 1"/>
+          <geom class="vis" mesh="cable_upper_arm_J3_motor" rgba="0.85 0.12 0.10 1"/>
+          <geom class="vis" mesh="hardware_link2" rgba="0.12 0.12 0.13 1"/>
+          <body name="link3" pos="0 0 0.08">
+            <joint name="joint3" axis="0 1 0" range="-2.2689 2.2689"/>
+            <inertial pos="0.000695946 0.0126239 0.0428075" quat="0.711047 0.143316 -0.673208 -0.143748" mass="0.07902" diaginertia="2.57576e-05 6.98579e-05 8.00909e-05"/>
+            <geom class="vis" mesh="forearm" rgba="0.93 0.93 0.95 1"/>
+            <geom class="vis" mesh="lid_J4_motor" rgba="0.30 0.31 0.35 1"/>
+            <geom class="vis" mesh="motor_J4_24BYJ48" rgba="0.22 0.36 0.72 1"/>
+            <geom class="vis" mesh="esp_clamp_left" rgba="0.93 0.93 0.95 1"/>
+            <geom class="vis" mesh="esp_clamp_right" rgba="0.93 0.93 0.95 1"/>
+            <geom class="vis" mesh="pcb_freenove_esp32s3_cam" rgba="0.08 0.42 0.24 1"/>
+            <geom class="vis" mesh="cable_esp_dupont" rgba="0.85 0.12 0.10 1"/>
+            <geom class="vis" mesh="camera_wrist_OV2640" rgba="0.08 0.42 0.24 1"/>
+            <geom class="vis" mesh="esp_frame" rgba="0.93 0.93 0.95 1"/>
+            <geom class="vis" mesh="pcb_forearm_595_npn" rgba="0.08 0.42 0.24 1"/>
+            <geom class="vis" mesh="pcb_mpu6050" rgba="0.08 0.42 0.24 1"/>
+            <geom class="vis" mesh="cable_forearm_bus" rgba="0.85 0.12 0.10 1"/>
+            <geom class="vis" mesh="cable_forearm_595" rgba="0.85 0.12 0.10 1"/>
+            <geom class="vis" mesh="cable_forearm_J4_motor" rgba="0.85 0.12 0.10 1"/>
+            <geom class="vis" mesh="cable_forearm_SG90" rgba="0.85 0.12 0.10 1"/>
+            <geom class="vis" mesh="endstop_J4_holder" rgba="0.93 0.93 0.95 1"/>
+            <geom class="vis" mesh="switch_J4_6x6" rgba="0.08 0.42 0.24 1"/>
+            <geom class="vis" mesh="cable_endstop_J4" rgba="0.85 0.12 0.10 1"/>
+            <geom class="vis" mesh="hardware_link3" rgba="0.12 0.12 0.13 1"/>
+            <camera name="arm_cam" pos="0.0000 0.0460 0.0425" xyaxes="0 1 0 1 0 0" fovy="66"/>
+            <body name="link4" pos="0 0 0.08">
+              <joint name="joint4" axis="1 0 0" range="-1.5708 1.3265"/>
+              <inertial pos="0.000424346 -1.67403e-05 0.0432296" quat="0.486894 0.479802 0.517614 -0.514587" mass="0.04625" diaginertia="1.14941e-05 1.4096e-05 1.99332e-05"/>
+              <geom class="vis" mesh="wrist_drive_hub" rgba="0.93 0.93 0.95 1"/>
+              <geom class="vis" mesh="wrist_gripper_body" rgba="0.93 0.93 0.95 1"/>
+              <geom class="vis" mesh="servo_SG90" rgba="0.22 0.36 0.72 1"/>
+              <geom class="vis" mesh="servo_horn_SG90" rgba="0.08 0.42 0.24 1"/>
+              <geom class="vis" mesh="gripper_top_plate" rgba="0.93 0.93 0.95 1"/>
+              <geom class="vis" mesh="gripper_rail_left" rgba="0.93 0.93 0.95 1"/>
+              <geom class="vis" mesh="gripper_rail_right" rgba="0.93 0.93 0.95 1"/>
+              <geom class="vis" mesh="cable_wrist_SG90" rgba="0.85 0.12 0.10 1"/>
+              <geom class="vis" mesh="hardware_link4" rgba="0.12 0.12 0.13 1"/>
+              <site name="tool0" pos="0 0 0.0827" size="0.002" rgba="1 0 0 1"/>
+              <body name="finger_l" pos="0 -0.002 0.0647">
+                <joint name="finger_l_joint" type="slide" axis="0 -1 0" range="0 0.007" armature="0.05" damping="1.0" frictionloss="0"/>
+                <inertial pos="-1.95075e-05 -0.00311842 0.010367" quat="0.483296 -0.518287 -0.515724 -0.481489" mass="0.00145" diaginertia="9.05363e-08 1.47299e-07 2.2846e-07"/>
+                <geom class="vis" mesh="finger_left" rgba="0.30 0.31 0.35 1"/>
+                <geom class="finger" size="0.007 0.0015 0.012" pos="0 -0.0015 0.017"/>
+              </body>
+              <body name="finger_r" pos="0 0.002 0.0647">
+                <joint name="finger_r_joint" type="slide" axis="0 1 0" range="0 0.007" armature="0.05" damping="1.0" frictionloss="0"/>
+                <inertial pos="-0.000574647 0.00311675 0.0103558" quat="0.460446 0.482888 0.549408 -0.502951" mass="0.00145" diaginertia="8.03124e-08 1.47988e-07 2.18985e-07"/>
+                <geom class="vis" mesh="finger_right" rgba="0.30 0.31 0.35 1"/>
+                <geom class="finger" size="0.007 0.0015 0.012" pos="0 0.0015 0.017"/>
+              </body>
+            </body>
+          </body>
+        </body>
+      </body>
+    </body>
+  </worldbody>
+  <equality><joint joint1="finger_r_joint" joint2="finger_l_joint" polycoef="0 1 0 0 0"/></equality>
+  <contact><exclude body1="finger_l" body2="finger_r"/></contact>
+  <actuator>
+    <position name="joint1" joint="joint1" kp="7.0" kv="0.0420" forcerange="-0.0850 0.0850" ctrlrange="-2.7925 2.7925"/>
+    <position name="joint2" joint="joint2" kp="20.0" kv="0.1200" forcerange="-0.3923 0.3923" ctrlrange="-1.8326 1.9373"/>
+    <position name="joint3" joint="joint3" kp="10.0" kv="0.0600" forcerange="-0.1308 0.1308" ctrlrange="-2.2689 2.2689"/>
+    <position name="joint4" joint="joint4" kp="3.0" kv="0.0180" forcerange="-0.0245 0.0245" ctrlrange="-1.5708 1.3265"/>
+    <position name="gripper" joint="finger_l_joint" kp="400" forcerange="-4 4" ctrlrange="0 0.007"/>
+  </actuator>
+</mujoco>
