@@ -1,7 +1,7 @@
 import math
 import time
 import mujoco  # pyright: ignore[reportMissingImports]
-
+from PIL import Image  # pyright: ignore[reportMissingImports]
 
 class Arm:  # my robot as 1 object
     def __init__(self):  # runs once when the object is created
@@ -194,3 +194,35 @@ class Arm:  # my robot as 1 object
             mujoco.mj_step(self.model, self.data)  # one step of physics
             viewer.sync()  # show it in the window
             time.sleep(step_time)  # real-time pace
+
+    def take_photo(self, camera_name, file_name):  # picture from one of the model's cameras
+        renderer = mujoco.Renderer(self.model, 480, 640)  # a small "film": 640 x 480 pixels
+        renderer.update_scene(self.data, camera=camera_name)  # look through that camera
+        picture = renderer.render()  # take it: rows x columns x 3 colours (red, green, blue)
+        Image.fromarray(picture).save(file_name)  # save it as a png file
+        renderer.close()  # free the film
+        return picture  # give the picture back, we'll search it for colours later
+
+    def find_green(self, picture):  # where is the green cube in the picture? gives [column, row] in pixels
+        count = 0  # how many green pixels we found
+        sum_col = 0  # all their columns added up
+        sum_row = 0  # all their rows added up
+        for row in range(480):  # every row of the picture, top to bottom
+            for col in range(640):  # every pixel in that row, left to right
+                red = int(picture[row][col][0])  # how much red (0-255)
+                green = int(picture[row][col][1])  # how much green
+                blue = int(picture[row][col][2])  # how much blue
+                if green > 150 and red < 100 and blue < 100:  # lots of green, little of the rest = our cube
+                    count = count + 1  # one more green pixel
+                    sum_col = sum_col + col  # remember where it was
+                    sum_row = sum_row + row
+        if count == 0:  # nothing green at all
+            print("no green cube in sight")  # say it
+            return None  # and give up
+        return [sum_col / count, sum_row / count]  # the middle of all green pixels
+
+    def pixel_to_mm(self, col, row):  # pixel on the top camera picture -> point on the desk in mm
+        mm_per_pixel = 1.0128  # camera is 43 cm up and sees about 1 mm per pixel
+        x = 80 + (240 - row) * mm_per_pixel  # picture middle is x = 80, going up the picture = forward
+        y = -10 - (col - 320) * mm_per_pixel  # picture middle is y = -10, going right = robot's right (-y)
+        return [x, y]

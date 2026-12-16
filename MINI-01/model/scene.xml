@@ -31,7 +31,7 @@
     <!-- four small cubes to pick up (10 x 10 x 10 mm) -->
     <body name="block" pos="0.1 0 0.005">
       <freejoint name="block"/>
-      <geom name="block" type="box" size="0.005 0.005 0.005" mass="0.005" rgba="0.95 0.6 0.1 1" friction="1.2 0.02 0.001" condim="4"/>
+      <geom name="block" type="box" size="0.005 0.005 0.005" mass="0.005" rgba="0.1 0.8 0.1 1" friction="1.2 0.02 0.001" condim="4"/>
     </body>
     <body name="block2" pos="0.087 -0.05 0.005">
       <freejoint name="block2"/>

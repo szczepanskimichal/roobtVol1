@@ -137,6 +137,15 @@ def build_tower(arm, viewer):  # one tower, four cubes
     stack_block(arm, viewer, 87, 50, 63.6, -63.6, 2)      # yellow: level 2
     stack_block_over(arm, viewer, 0, -100, 63.6, -63.6, 3)  # red: level 3, from the other side
 
+def fetch_green(arm, viewer):  # look at the desk, find the green cube, put it on the left
+    picture = arm.take_photo("top_cam", "photo.png")  # look at the desk
+    spot = arm.find_green(picture)                    # find the green cube in the picture
+    if spot is None:                                  # nothing green?
+        return                                        # then there's nothing to do
+    xy = arm.pixel_to_mm(spot[0], spot[1])            # picture -> desk, in mm
+    print("I see the green cube at", xy)              # say what you saw
+    move_block(arm, viewer, xy[0], xy[1], 0, 100)     # go there and bring it to the left
+
 def marker_to_cup(arm, viewer):  # put the red marker into the cup, next to the blue pen
     arm.open_gripper()                          # open the fingers first
     arm.go_down(viewer, -86.6, 50, 30, 3)       # above the middle of the marker
@@ -163,6 +172,13 @@ arm.speed = 2  # whole show twice as fast
 
 with mujoco.viewer.launch_passive(arm.model, arm.data) as viewer:  # open window
     arm.wait(viewer, 1)    # short pause at start
+    
+    #picture = arm.take_photo("top_cam", "photo.png")  # look at the desk
+    #spot = arm.find_green(picture)                    # find the green cube in the picture
+    #print("cube in the picture at pixel:", spot)      # where in the picture
+    #print("cube on the desk at mm:", arm.pixel_to_mm(spot[0], spot[1]))  # where on the desk    
+    fetch_green(arm, viewer)     # 4. find the green cube with the camera and fetch it
+    
     #greet(arm, viewer)     # 1. hello
     #pick_pen(arm, viewer)  # 2. take the pen
     #dance(arm, viewer)     # 3. dance with it
@@ -172,7 +188,7 @@ with mujoco.viewer.launch_passive(arm.model, arm.data) as viewer:  # open window
     #pick_and_place(arm, viewer)  # 4. pick up and place an object
     #tidy_blocks(arm, viewer)     # 4. tidy up the desk
     #build_tower(arm, viewer)    # 4. build a tower of blocks
-    marker_to_cup(arm, viewer)  # 4. put the marker into the cup
+    #marker_to_cup(arm, viewer)  # 4. put the marker into the cup
     park(arm, viewer)      # 5. fold and rest
 
     while viewer.is_running():  # keep the window open until you close it
