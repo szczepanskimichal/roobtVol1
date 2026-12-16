@@ -8,6 +8,6 @@ def frames(q,P):
     F["link1"]=_T(0,0,P["BASE_H"])@_Rz(r(q[0]))
     F["link2"]=F["link1"]@_T(0,0,P["SHOULDER_Z"])@_Ry(r(q[1]))
     F["link3"]=F["link2"]@_T(0,0,P["L1"])@_Ry(r(q[2]))
-    F["link4"]=F["link3"]@_T(0,0,P["L2"])@_Rx(r(q[3]))
+    F["link4"]=F["link3"]@_T(0,0,P["L2"])@(_Ry(r(q[3])) if P.get("J4_AXIS","X")=="Y" else _Rx(r(q[3])))
     F["finger_l"]=F["link4"]@_T(0,-2-q[4],P["FZ"]);F["finger_r"]=F["link4"]@_T(0,2+q[4],P["FZ"])
     return F

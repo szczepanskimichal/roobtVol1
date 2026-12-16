@@ -20,10 +20,10 @@ LIMITS = {"joint1": (-160, 160), "joint2": (-105, 111), "joint3": (-130, 130), "
 # output torque (N m) = motor pull-in torque x gear ratio x 0.85 efficiency
 KGCM = 0.0980665
 TORQUE = {"joint1": 0.34 * 3 * 0.85 * KGCM, "joint2": 2 * 0.25 * 10 * 0.80 * KGCM,   # v5: J1 28BYJ-48, J2 = 2x 24BYJ48
-          "joint3": 0.25 * (20 / 3) * 0.80 * KGCM, "joint4": 0.25 * KGCM}
+          "joint3": 0.25 * (20 / 3) * 0.80 * KGCM, "joint4": 0.25 * 3 * 0.85 * KGCM}   # v5.3: 1:3 printed gear
 # output speed (rad/s): 28BYJ ~15 rpm, 24BYJ ~20 rpm at 5 V half-step, divided by the gear ratio
 RPM = lambda r: r * 2 * math.pi / 60
-SPEED = {"joint1": RPM(15 / 3), "joint2": RPM(20 / 10), "joint3": RPM(20 / (20 / 3)), "joint4": RPM(20)}
+SPEED = {"joint1": RPM(15 / 3), "joint2": RPM(20 / 10), "joint3": RPM(20 / (20 / 3)), "joint4": RPM(20 / 3)}
 
 LINKS = ["base_link", "link1", "link2", "link3", "link4", "finger_l", "finger_r"]
 COLORS = {"print": "0.93 0.93 0.95 1", "motor": "0.22 0.36 0.72 1", "buy": "0.08 0.42 0.24 1", "cable": "0.85 0.12 0.10 1", "hw": "0.12 0.12 0.13 1"}
@@ -70,7 +70,7 @@ J = dict(
     joint1=("base_link", "link1", (0, 0, P["BASE_H"] * mm), "0 0 1"),
     joint2=("link1", "link2", (0, 0, P["SHOULDER_Z"] * mm), "0 1 0"),
     joint3=("link2", "link3", (0, 0, P["L1"] * mm), "0 1 0"),
-    joint4=("link3", "link4", (0, 0, P["L2"] * mm), "1 0 0"),
+    joint4=("link3", "link4", (0, 0, P["L2"] * mm), "0 1 0" if P.get("J4_AXIS", "X") == "Y" else "1 0 0"),   # v5.3: pitch
 )
 FZ = P["FZ"] * mm
 TOOL = FZ + 0.018            # centre between the fingertips

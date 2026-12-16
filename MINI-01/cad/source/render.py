@@ -16,7 +16,7 @@ DESK=os.environ.get("DESK")=="1"
 F["link1"]=T(0,0,BH)@Rz(r(q[0]))
 F["link2"]=F["link1"]@T(0,0,SZ)@Ry(r(q[1]))
 F["link3"]=F["link2"]@T(0,0,L1)@Ry(r(q[2]))
-F["link4"]=F["link3"]@T(0,0,L2)@Rx(r(q[3]))
+F["link4"]=F["link3"]@T(0,0,L2)@(Ry(r(q[3])) if P.get("J4_AXIS","X")=="Y" else Rx(r(q[3])))
 g=q[4]
 F["finger_l"]=F["link4"]@T(0,-2-g,FZ); F["finger_r"]=F["link4"]@T(0,2+g,FZ)
 cols={"print":(.92,.92,.94),"motor":(.25,.4,.75),"buy":(.1,.45,.25),"cable":(.85,.12,.1),"hw":(.12,.12,.13)}

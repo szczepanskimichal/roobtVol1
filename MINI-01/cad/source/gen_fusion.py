@@ -14,7 +14,7 @@ JOINTS = [  # name, parent, child, point (mm, assembly frame), motion, axis, (mi
     ("J1_base", "base_link", "link1", (0, 0, BH), "rev", "Z", LIM.get("J1", (-165, 165))),
     ("J2_shoulder", "link1", "link2", (0, 0, BH + SZ), "rev", "Y", LIM.get("J2", (-108, 111))),
     ("J3_elbow", "link2", "link3", (0, 0, BH + SZ + L1), "rev", "Y", LIM.get("J3", (-130, 130))),
-    ("J4_wrist", "link3", "link4", (0, 0, BH + SZ + L1 + L2), "rev", "X", LIM.get("J4", (-90, 90))),
+    ("J4_wrist", "link3", "link4", (0, 0, BH + SZ + L1 + L2), "rev", P.get("J4_AXIS", "X"), LIM.get("J4", (-90, 90))),
     ("finger_left", "link4", "finger_l", (0, -7, BH + SZ + L1 + L2 + FZ), "slide", "Y", (-2, 5)),
     ("finger_right", "link4", "finger_r", (0, 7, BH + SZ + L1 + L2 + FZ), "slide", "Y", (-5, 2)),
 ]

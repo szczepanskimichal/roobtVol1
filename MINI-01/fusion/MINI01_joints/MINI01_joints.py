@@ -65,6 +65,7 @@ LINKS = {
   "esp_frame",
   "pcb_forearm_595_npn",
   "pcb_mpu6050",
+  "gear_J4_pinion_12T",
   "cable_forearm_bus",
   "cable_forearm_595",
   "cable_forearm_J4_motor",
@@ -105,7 +106,7 @@ LINKS = {
   "hardware_desk"
  ]
 }
-JOINTS = [["J1_base", "base_link", "link1", [0, 0, 26.0], "rev", "Z", [-165, 165]], ["J2_shoulder", "link1", "link2", [0, 0, 60.0], "rev", "Y", [-108, 111]], ["J3_elbow", "link2", "link3", [0, 0, 140.0], "rev", "Y", [-130, 130]], ["J4_wrist", "link3", "link4", [0, 0, 220.0], "rev", "X", [-90, 90]], ["finger_left", "link4", "finger_l", [0, -7, 284.7], "slide", "Y", [-2, 5]], ["finger_right", "link4", "finger_r", [0, 7, 284.7], "slide", "Y", [-5, 2]]]
+JOINTS = [["J1_base", "base_link", "link1", [0, 0, 26.0], "rev", "Z", [-165, 165]], ["J2_shoulder", "link1", "link2", [0, 0, 60.0], "rev", "Y", [-108, 111]], ["J3_elbow", "link2", "link3", [0, 0, 140.0], "rev", "Y", [-130, 130]], ["J4_wrist", "link3", "link4", [0, 0, 220.0], "rev", "Y", [-90, 90]], ["finger_left", "link4", "finger_l", [0, -7, 284.7], "slide", "Y", [-2, 5]], ["finger_right", "link4", "finger_r", [0, 7, 284.7], "slide", "Y", [-5, 2]]]
 GROUND = ["base_link", "desk"]
 
 

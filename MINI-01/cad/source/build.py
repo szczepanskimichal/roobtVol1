@@ -8,7 +8,7 @@ Frames (mm, Z up):
   link1     : turret, origin on J1 axis at top of base (z = BASE_H)
   link2     : upper arm, origin on J2 (shoulder) axis, arm along +Z, joint axis +Y
   link3     : forearm, origin on J3 (elbow) axis, arm along +Z, joint axis +Y
-  link4     : wrist + gripper, origin on J4 axis, J4 axis = +X
+  link4     : wrist + gripper, origin on J4 axis; v5.3: J4 axis = +Y (pitch, was +X = sideways)
   finger_l / finger_r : prismatic along +/-Y
 
 Run:  python build.py  -> STEP + STL per part, assembly STEP, mass report.
@@ -24,6 +24,8 @@ BASE_R, BASE_H = 48.0, 26.0          # base drum (v5: 28BYJ-48 inside, 3 feet to
 SHOULDER_Z = 34.0                     # J2 axis above the base top -> 60 mm from table
 L1, L2 = 80.0, 80.0                   # upper arm, forearm
 WRIST_TO_GRIP = 30.0                  # J4 axis -> gripper body
+WRIST_ROT = 90.0                      # v5.3 (Michal 2026-12-11): wrist housing + yoke turned 90 deg about the forearm
+J4_AXIS = "Y"                         # -> J4 axis = +Y like J2/J3 = pitch (up/down); gripper + fingers NOT turned (jaws still close sideways)
 GRIP_LEN = 38.0                       # gripper body + fingers
 WALL = 2.2
 
@@ -42,6 +44,9 @@ M24 = dict(body_d=24.0, body_h=18.2, ear_span=30.0, ear_hole=3.2, ear_w=6.0,   #
 J1_GEAR = dict(m=0.8, zp=12, zg=36)          # external spur, pinion on motor
 J2_GEAR = dict(m1=0.8, z1=12, z2=36, m=1.0, zp=12, zg=40)   # 2-stage: 12T->36T (m0.8) / 12T->ring 40T (m1.0) = 1:10
 J3_GEAR = dict(m1=0.8, z1=12, z2=24, m=0.8, zp=12, zg=40)   # 2-stage: 12T->24T/12T compound -> ring 40T = 1:6.67
+J4_GEAR = dict(m=0.8, zp=12, zg=36)          # v5.3: wrist pitch 12T on the motor -> 36T on the J4 axis = 1:3
+CD4 = J4_GEAR["m"] * (J4_GEAR["zp"] + J4_GEAR["zg"]) / 2   # 19.2: motor shaft sits this far below the J4 axis
+GEAR4_X = (17.7, 22.2)                       # gear layer outside the J4 lid (pre-WR frame, x along J4)
 FACE = 5.0                                     # gear face width
 
 PLA_DENSITY = 1.24e-3 * 0.65                   # g/mm3, ~3 walls + 25 % infill
@@ -168,6 +173,16 @@ def place(wp, axis="Z", origin=(0, 0, 0), rot_about_axis=0.0):
     elif axis == "X":
         s = s.rotate((0, 0, 0), (0, 1, 0), 90)       # +Z -> +X
     return s.translate(origin)
+
+
+def WR(wp):
+    """v5.3: wrist features of the forearm, modelled with J4 along +X, turned about the forearm axis"""
+    return wp.rotate((0, 0, 0), (0, 0, 1), WRIST_ROT)
+
+
+def WRp(p):
+    a = math.radians(WRIST_ROT)
+    return (p[0] * math.cos(a) - p[1] * math.sin(a), p[0] * math.sin(a) + p[1] * math.cos(a), p[2])
 
 
 def cyl_y(r, y0, y1, x=0, z=0):
@@ -617,20 +632,21 @@ fa = fa.cut(box(-4, 4, -2.8, 2.8, 4, L2 - 14))                    # cable channe
 # wrist housing: holds the J4 24BYJ48, shaft along +X on the J4 axis (z = L2)
 WH_Y = 21.5
 WX = 4.0                                   # v5.1: measured 24BYJ48 is 19 mm tall -> +X side of the wrist moved out by WX
-wh = box(-9.5, 9.5 + WX, -WH_Y, WH_Y, L2 - 22, L2, fillet=4).union(cyl_x(12.8, -9.5, 9.5 + WX, 0, L2))
-wh = wh.cut(box(-7.5, 9.6 + WX, -WH_Y + 2, WH_Y - 2, L2 - 20, L2))       # motor pocket (lid on +X)
+wh = box(-9.5, 9.5 + WX, -WH_Y, WH_Y, L2 - CD4 - 8.4, L2, fillet=4).union(cyl_x(12.8, -9.5, 9.5 + WX, 0, L2))
+wh = wh.cut(box(-7.5, 9.6 + WX, -WH_Y + 2, WH_Y - 2, L2 - CD4 - 6.4, L2))       # motor pocket (lid on +X)
 wh = wh.cut(cyl_x(10.8, -7.5, 9.6 + WX, 0, L2))
-fa = fa.union(wh)
+fa = fa.union(WR(wh))
+fa = fa.cut(WR(box(-7.5, 9.6 + WX, -WH_Y + 2, WH_Y - 2, L2 - CD4 - 6.4, L2 - 8)))   # v5.3: lower pocket also through the forearm beam
 # hollow pivot boss for the -X ear: bearing + SG90 wire passage (wire leaves through a side slot)
-fa = fa.union(cyl_x(5.4, -15.5, -9.0, 0, L2)).cut(cyl_x(1.9, -15.6, -7.4, 0, L2))
+fa = fa.union(WR(cyl_x(5.4, -15.5, -9.0, 0, L2))).cut(WR(cyl_x(1.9, -15.6, -7.4, 0, L2)))
 fa = fa.cut(box(-10.5, -3.5, -2.5, 2.5, 28, 34))                  # exit from the channel to the boards
-fa = fa.cut(cyl_x(M24["shaft_d"] / 2 + 3.2, 9.0 + WX, 12 + WX, 0, L2))
+fa = fa.cut(WR(cyl_x(M24["shaft_d"] / 2 + 3.2, 9.0 + WX, 12 + WX, 0, L2 - CD4)))
 # v5.2: ESP32-S3 board moved off the -X face (side mount on +Y, see ESP_SIDE below), so the elbow folds +-130
 # MPU6050 pad on the +X face (fits through the elbow slot)
 fa = fa.union(box(9, 11, -8, 8, 20, 40))
-fa = fa.cut(box(-7.4, 4, -2.8, 2.8, 49, 60.5))                    # motor-pocket floor: J4 + SG90 leads drop into the channel
-NPN_HOLES = ((-4.0, 37.5), (6.5, 51.5))                           # forearm 595/NPN perfboard: 2x M2 on standoffs
-fa = fa.union(box(-10.0, -6.0, -7.5, 9.0, 27.5, 55.5))           # v5.2: pad for the 595 board (z >= 27.5 stays clear of the elbow at -130)
+fa = fa.cut(WR(box(-7.4, 4, -2.8, 2.8, 49, 60.5)))                    # motor-pocket floor: J4 + SG90 leads drop into the channel
+NPN_HOLES = ((-4.0, 37.5), (6.5, 49.0))   # v5.3: board 2.5 mm shorter (under the lowered J4 housing)                           # forearm 595/NPN perfboard: 2x M2 on standoffs
+fa = fa.union(box(-10.0, -6.0, -7.5, 9.0, 27.5, 53.0))           # v5.2: pad for the 595 board (z >= 27.5 stays clear of the elbow at -130)
 fa = fa.cut(box(-10.5, -3.5, -2.5, 2.5, 28, 34))                  # exit from the channel to the 595 board (re-cut through the pad)
 for (py, pz) in NPN_HOLES:
     fa = fa.union(cyl_x(2.6, -10.0, -8.0, py, pz)).cut(cyl_x(INS_M2[0] / 2, -10.1, -10.0 + INS_M2[1], py, pz))
@@ -644,26 +660,29 @@ for (py, pz) in MPU_HOLES:
     screw("link3", 2, 5, (12.6, py, pz), (-1, 0, 0), ["pcb_mpu6050", "forearm"])
 fa = fa.cut(box(3.5, 11.1, -2.0, 2.0, 21.0, 24.5))                 # MPU leads into the cable channel
 # J4 lid: 2x M2 into bosses in the bottom corners of the motor pocket
-LID_HOLES = ((-16.5, 63.0), (16.5, 63.0))
+LID_HOLES = ((-16.5, L2 - CD4 - 3.0), (16.5, L2 - CD4 - 3.0), (-17.0, 74.0), (17.0, 74.0))   # v5.3: 4 screws, lid carries the J4 axle
 for (py, pz) in LID_HOLES:
-    fa = fa.union(cyl_x(2.6, 3.5, 9.5 + WX, py, pz)).cut(cyl_x(INS_M2[0] / 2, 9.5 + WX - INS_M2[1], 9.6 + WX, py, pz))
-    insert("link3", 2, (9.5 + WX, py, pz), (-1, 0, 0), "forearm")
-    screw("link3", 2, 6, (11.5 + WX, py, pz), (-1, 0, 0), ["lid_J4_motor", "forearm"])
+    fa = fa.union(WR(cyl_x(2.6, 3.5, 9.5 + WX, py, pz))).cut(WR(cyl_x(INS_M2[0] / 2, 9.5 + WX - INS_M2[1], 9.6 + WX, py, pz)))
+    insert("link3", 2, WRp((9.5 + WX, py, pz)), WRp((-1, 0, 0)), "forearm")
+    screw("link3", 2, 6, WRp((11.5 + WX, py, pz)), WRp((-1, 0, 0)), ["lid_J4_motor", "forearm"])
 # J4 motor hangs on the lid: 2x M3 through lid + motor ears, nuts behind the ears
-J4_EARS = ((-M24["ear_span"] / 2, L2 - M24["shaft_off"]), (M24["ear_span"] / 2, L2 - M24["shaft_off"]))
+J4_EARS = ((-M24["ear_span"] / 2, L2 - CD4 + M24["shaft_off"]), (M24["ear_span"] / 2, L2 - CD4 + M24["shaft_off"]))   # v5.3: body above the shaft
 for (py, pz) in J4_EARS:
-    screw("link3", 2, 6, (11.5 + WX, py, pz), (-1, 0, 0), ["motor_J4_24BYJ48", "lid_J4_motor"], removed=["wrist_drive_hub"],
+    screw("link3", 2, 6, WRp((11.5 + WX, py, pz)), WRp((-1, 0, 0)), ["motor_J4_24BYJ48", "lid_J4_motor"], removed=["wrist_drive_hub", "gear_J4_pinion_12T"],
           note="M2 + washer in the 3.2 ear hole (low head clears the wrist hub); motor + lid go in as one unit")
-    nut("link3", 2, (8.7 + WX, py, pz), (-1, 0, 0))
+    nut("link3", 2, WRp((8.7 + WX, py, pz)), WRp((-1, 0, 0)))
 add("forearm", "link3", fa, color=WHITE)
-wrist_lid = box(9.5 + WX, 11.5 + WX, -WH_Y, WH_Y, L2 - 22, L2, fillet=0).union(cyl_x(12.8, 9.5 + WX, 11.5 + WX, 0, L2)).cut(cyl_x(M24["shaft_d"] / 2 + 2.2, 9 + WX, 12 + WX, 0, L2))
+wrist_lid = box(9.5 + WX, 11.5 + WX, -WH_Y, WH_Y, L2 - CD4 - 8.4, L2, fillet=0).union(cyl_x(12.8, 9.5 + WX, 11.5 + WX, 0, L2)).cut(cyl_x(M24["shaft_d"] / 2 + 2.2, 9 + WX, 12 + WX, 0, L2 - CD4))
+wrist_lid = wrist_lid.union(cyl_x(4.5, 11.5 + WX, GEAR4_X[0] - 0.3, 0, L2)).union(cyl_x(3.0, 11.5 + WX, GEAR4_X[1] + 0.3, 0, L2))   # v5.3: J4 axle pin (36T turns on it) + collar
 for (py, pz) in LID_HOLES:
     wrist_lid = wrist_lid.cut(cyl_x(M2_CLR / 2, 9 + WX, 12 + WX, py, pz))
 for (py, pz) in J4_EARS:
     wrist_lid = wrist_lid.cut(cyl_x(M2_CLR / 2, 9 + WX, 12 + WX, py, pz))
-add("lid_J4_motor", "link3", wrist_lid, color=GREY)
-m4 = stepper(M24, "J4").rotate((0, 0, 0), (0, 0, 1), 90).rotate((0, 0, 0), (0, 1, 0), 90).translate((9.5 + WX, 0, L2))
-add("motor_J4_24BYJ48", "link3", m4, kind="motor", color=BLUE)
+add("lid_J4_motor", "link3", WR(wrist_lid), color=GREY)
+m4 = stepper(M24, "J4").rotate((0, 0, 0), (0, 0, 1), 90).rotate((0, 0, 0), (0, 1, 0), 90).rotate((0, 0, 0), (1, 0, 0), 180).translate((9.5 + WX, 0, L2 - CD4))
+# v5.3: 12T pinion on the motor shaft, outside the lid
+pin4 = spur(J4_GEAR["m"], J4_GEAR["zp"], GEAR4_X[1] - GEAR4_X[0], bore=M24["shaft_d"], mate=(J4_GEAR["zg"], False)).rotate((0, 0, 0), (0, 1, 0), 90).translate((GEAR4_X[0], 0, L2 - CD4))
+add("motor_J4_24BYJ48", "link3", WR(m4), kind="motor", color=BLUE)
 # ---- v5.2 ESP32-S3 side mount (Michal 2026-12-10: J3 must fold +-130 both ways)
 # The board stands on a printed tray OUTSIDE the elbow fork on the +Y side (beyond the +Y cheek,
 # the J3 pin flange and its screw heads at y <= 18.5), plane XZ, components facing +Y.
@@ -732,6 +751,7 @@ for sx in (-1, 1):
     br = br.union(box(*sorted((sx * 4.35, sx * 6.0)), cy - 4.25, cy + 6.0, cz - 1.5, cz + 1.0))   # side lips
 br = br.union(box(-6.0, 6.0, cy + 4.35, cy + 6.0, cz - 1.5, cz + 1.0))             # back lip
 frame = frame.union(br)
+frame = frame.cut(box(-22, 22, 14.9, 16.0, 52.0, 56.0))          # v5.3: notch under the lowered J4 lid
 add("esp_frame", "link3", frame, color=ACCENT)
 PARTS["forearm"]["wp"] = fa
 # J3 mechanical end (Michal 2026-12-09): a block on the floor of the elbow slot, shaped to the forearm
@@ -745,7 +765,7 @@ fa_at_stop2 = fa.rotate((0, 0, 0), (0, 1, 0), -J3_STOP).translate((0, 0, L1))
 j3stop2 = box(-6.0, -1.0, -3.0, 3.0, L1 - 38 - 0.2, L1 - 14.5).cut(fa_at_stop2)
 PARTS["upper_arm"]["wp"] = PARTS["upper_arm"]["wp"].union(j3stop2)
 WRIST_CAM = list(CAM_C)
-npn = box(-11.6, -10.0, -9, 9, 29, 54)
+npn = box(-11.6, -10.0, -9, 9, 29, 51.5)
 for (py, pz) in NPN_HOLES:
     npn = npn.cut(cyl_x(M2_CLR / 2, -12, -9, py, pz))
 add("pcb_forearm_595_npn", "link3", npn, kind="buy", color=PCB)
@@ -768,13 +788,29 @@ wy = wy.cut(box(-12.5, -9.5, -1.9, 1.9, W2G - 4, W2G + 5))
 HUB_HOLES = ((-6.0, W2G - 3.0), (6.0, W2G - 3.0))
 for (py, pz) in HUB_HOLES:
     wy = wy.cut(cyl_x(INS_M2[0] / 2, 13.6 + WX - INS_M2[1], 13.7 + WX, py, pz))
-    insert("link4", 2, (13.6 + WX, py, pz), (-1, 0, 0), "wrist_gripper_body")
-    screw("link4", 2, 6, (16.2 + WX, py, pz), (-1, 0, 0), ["wrist_drive_hub", "wrist_gripper_body"])
-hub = box(13.7 + WX, 16.2 + WX, -8, 8, 0, W2G - 8).union(cyl_x(8, 13.7 + WX, 16.2 + WX)).union(box(13.7 + WX, 16.2 + WX, -12, 12, W2G - 8, W2G + 2))
-hub = hub.cut(cyl_x(M24["shaft_d"] / 2 + 0.05, 13 + WX, 18.5 + WX))             # press fit on the D-shaft (4.3 mm engaged)
+    insert("link4", 2, WRp((13.6 + WX, py, pz)), WRp((-1, 0, 0)), "wrist_gripper_body")
+    screw("link4", 2, 8, WRp((GEAR4_X[1], py, pz)), WRp((-1, 0, 0)), ["wrist_drive_hub", "wrist_gripper_body"])
+# v5.3: yoke turned with the wrist (J4 = pitch); the gripper on top keeps its orientation, so the SG90 lead
+# now runs in the cross-bar from the gripper's lead hole (x -11, y 0) to the middle and then out to the -Y ear
+wy = WR(wy)
+wy = wy.union(box(-15.0, -6.0, -4.5, 4.5, W2G - 8, W2G + 2))          # cross-bar widened under the gripper's lead hole
+wy = wy.cut(box(-12.5, 1.9, -1.9, 1.9, W2G - 4, W2G - 1)).cut(box(-1.9, 1.9, -17.6, 1.9, W2G - 4, W2G - 1))
+wy = wy.cut(box(-12.5, -9.5, -1.9, 1.9, W2G - 4, W2G + 5))           # up into the gripper housing
+# v5.3: the +X ear is now the 36T gear (turns on the lid's axle pin) + a plate bolted to the cross-bar
+hub = spur(J4_GEAR["m"], J4_GEAR["zg"], GEAR4_X[1] - GEAR4_X[0]).rotate((0, 0, 0), (0, 1, 0), 90).translate((GEAR4_X[0], 0, 0))
+hub = hub.union(box(GEAR4_X[0], GEAR4_X[1], -10, 10, 8, W2G + 2))
+hub = hub.cut(cyl_x(3.15, GEAR4_X[0] - 1, GEAR4_X[1] + 1))                    # bore on the Ø6 axle pin
 for (py, pz) in HUB_HOLES:
-    hub = hub.cut(cyl_x(M2_CLR / 2, 13 + WX, 17.5 + WX, py, pz))
-add("wrist_drive_hub", "link4", hub, color=ACCENT)
+    hub = hub.cut(cyl_x(M2_CLR / 2, GEAR4_X[0] - 1, GEAR4_X[1] + 1, py, pz))
+best4 = None                                                                    # phase the pinion into the 36T gaps
+for k in range(12):
+    cand = pin4.rotate((0, 0, L2 - CD4), (1, 0, L2 - CD4), 360.0 / J4_GEAR["zp"] * k / 12)
+    v = cand.val().intersect(hub.translate((0, 0, L2)).val()).Volume()
+    if best4 is None or v < best4[0]:
+        best4 = (v, cand)
+print(f"phase gear_J4_pinion_12T: overlap {best4[0]:.2f} mm3")
+add("gear_J4_pinion_12T", "link3", WR(best4[1]), color=ACCENT)
+add("wrist_drive_hub", "link4", WR(hub), color=ACCENT)
 
 # gripper housing: SG90 standing up (shaft towards the fingers), screwed by its tabs; horn drives both
 # finger carriages through pins in slots (scotch yoke) -> parallel jaws; carriages slide under two rails
@@ -936,11 +972,11 @@ add("cable_upper_arm_J3_motor", "link2", cable([(19.5, y3 - 2.3, L1 - 6), (15.5,
     kind="cable", color=CABLE)
 add("cable_forearm_bus", "link3", cable([(0, 0, 0), (0, 0, CAB_Z), (0, PLATE_Y1 + 1.0, CAB_Z)], BUS_R), kind="cable", color=CABLE)
 add("cable_forearm_595", "link3", cable([(0, 0, 31), (-8.4, 0, 31)], MOT_R), kind="cable", color=CABLE)
-add("cable_forearm_J4_motor", "link3", cable([(0, 0, L2 - 20.6), (0, 0, 33)], MOT_R), kind="cable", color=CABLE)
-add("cable_forearm_SG90", "link3", cable([(-15.6, 0, L2), (-6.3, 0, L2), (-6.3, 0, L2 - 23), (-3.0, 0, L2 - 28), (-3.0, 0, 33)], SERVO_R),
+add("cable_forearm_J4_motor", "link3", cable([(0, 0, L2 - CD4 - 7.0), (0, 0, 33)], MOT_R), kind="cable", color=CABLE)
+add("cable_forearm_SG90", "link3", cable([WRp(p) for p in [(-15.6, 0, L2), (-6.3, 0, L2), (-6.3, 0, L2 - 26), (-1.5, 0, L2 - 29), (-1.5, 0, 33)]], SERVO_R),
     kind="cable", color=CABLE)
-add("cable_wrist_SG90", "link4", cable([(-11, 0, WRIST_TO_GRIP + 4.2), (-11, 0, WRIST_TO_GRIP - 2.5), (-16.5, 0, WRIST_TO_GRIP - 2.5),
-                                         (-16.5, 0, 0), (-15.6, 0, 0)], SERVO_R), kind="cable", color=CABLE)
+add("cable_wrist_SG90", "link4", cable([(-11, 0, WRIST_TO_GRIP + 4.2), (-11, 0, WRIST_TO_GRIP - 2.5), (0, 0, WRIST_TO_GRIP - 2.5),
+                                         (0, -16.5, WRIST_TO_GRIP - 2.5), (0, -16.5, 0), (0, -15.6, 0)], SERVO_R), kind="cable", color=CABLE)
 
 # =============================================================== HOMING ENDSTOPS (6x6 tactile switch + printed leaf spring)
 # Steppers do not know where they are after power-up: each joint drives slowly until its switch closes.
@@ -1051,20 +1087,20 @@ add("cable_endstop_J2", "link1", cable([(-23.0, -5.2, J2_ES_BOT + 0.45), (-1.5, 
 # ---- J4: beside the wrist housing on the -X side, pressed by a tooth on the -X ear of the yoke near +87 deg.
 J4_HOME = 85.0
 J4_ES_R = 11.5                                    # nub top below the J4 axis
-O4 = (-13.5, 12.75, L2 - J4_ES_R - 1.8)
-ex4, ez4 = (0, -1, 0), (0, 0, 1)
+O4 = WRp((-13.5, 12.75, L2 - J4_ES_R - 1.8))
+ex4, ez4 = WRp((0, -1, 0)), (0, 0, 1)
 riser4, cut4 = endstop("J4", "link3", "forearm", O4, ex4, ez4, riser=O4[2] + ES_BOT - 58.5)
 PARTS["forearm"]["wp"] = PARTS["forearm"]["wp"].union(riser4).cut(cut4)
 # v5.2: the old camera-holder strut used to back this insert; a small block under the riser keeps its wall
-PARTS["forearm"]["wp"] = PARTS["forearm"]["wp"].union(box(O4[0] - 2.8, O4[0] + 2.8, 20.5 - 2.8, min(20.5 + 2.8, WH_Y), 55.5, 58.6)).cut(
-    cyl_z(INS_M2[0] / 2, 61.65 - INS_M2[1] - 0.1, 61.7, O4[0], 20.5))
+PARTS["forearm"]["wp"] = PARTS["forearm"]["wp"].union(WR(box(-13.5 - 2.8, -13.5 + 2.8, 20.5 - 2.8, min(20.5 + 2.8, WH_Y), 55.5, 58.6))).cut(
+    WR(cyl_z(INS_M2[0] / 2, 61.65 - INS_M2[1] - 0.1, 61.7, -13.5, 20.5)))
 J4_TOOTH = 92.0                                   # tooth centre over the nub at 92 deg -> leaf touched from ~77, switch ~85
 a = math.radians(-J4_TOOTH)
 t4 = box(-18.0, -13.0, -2.0, 2.0, -(J4_ES_R + 1.8), -7.5).edges("|X").chamfer(1.2)
-t4 = t4.rotate((0, 0, 0), (1, 0, 0), math.degrees(a))
+t4 = WR(t4.rotate((0, 0, 0), (1, 0, 0), math.degrees(a)))
 PARTS["wrist_gripper_body"]["wp"] = PARTS["wrist_gripper_body"]["wp"].union(t4)
-add("cable_endstop_J4", "link3", cable([es_pt(O4, ex4, ez4, (5.6, -4.6, ES_BOT + 0.35)), (-19.3, 6.0, O4[2] + ES_BOT + 0.35),
-                                        (-19.3, 6.0, 66.0)], 0.5), kind="cable", color=CABLE)
+add("cable_endstop_J4", "link3", cable([es_pt(O4, ex4, ez4, (5.6, -4.6, ES_BOT + 0.35)), WRp((-19.3, 6.0, O4[2] + ES_BOT + 0.35)),
+                                        WRp((-19.3, 6.0, 66.0))], 0.5), kind="cable", color=CABLE)
 HOMING = dict(J1=J1_HOME, J2=-107.0, J4=85.0)
 
 # =============================================================== DESK CAMERA STAND (desk, fixed to the desk)
@@ -1239,7 +1275,7 @@ for name, p in PARTS.items():
 
 asm.save(f"{OUT}/MINI-01_assembly.step")
 json.dump(dict(parts=report, params=dict(BASE_H=BASE_H, SHOULDER_Z=SHOULDER_Z, L1=L1, L2=L2,
-                                         WRIST_TO_GRIP=WRIST_TO_GRIP, FZ=FZ, TOP_CAM=TOP_CAM_POS, WRIST_CAM=WRIST_CAM, GRIP_TRAVEL=GRIP_TRAVEL,
+                                         WRIST_TO_GRIP=WRIST_TO_GRIP, WRIST_ROT=WRIST_ROT, J4_AXIS=J4_AXIS, FZ=FZ, TOP_CAM=TOP_CAM_POS, WRIST_CAM=WRIST_CAM, GRIP_TRAVEL=GRIP_TRAVEL,
                                          HOMING=HOMING)),
           open(f"{OUT}/mass_report.json", "w"), indent=1)
 tot = {}

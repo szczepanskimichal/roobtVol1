@@ -311,23 +311,23 @@
   "forearm": {
    "link": "link3",
    "kind": "print",
-   "volume_mm3": 22372.9,
-   "mass_g": 18.03,
+   "volume_mm3": 22868.6,
+   "mass_g": 18.43,
    "com_mm": [
-    -0.83,
-    0.36,
-    40.5
+    -0.39,
+    -0.75,
+    40.68
    ]
   },
   "lid_J4_motor": {
    "link": "link3",
    "kind": "print",
-   "volume_mm3": 2284.5,
-   "mass_g": 1.84,
+   "volume_mm3": 3013.1,
+   "mass_g": 2.43,
    "com_mm": [
-    14.5,
-    0.0,
-    72.3
+    -0.0,
+    14.84,
+    70.85
    ]
   },
   "motor_J4_24BYJ48": {
@@ -336,9 +336,9 @@
    "volume_mm3": 8994.2,
    "mass_g": 16.0,
    "com_mm": [
-    4.64,
     0.0,
-    73.2
+    4.64,
+    67.6
    ]
   },
   "esp_clamp_left": {
@@ -399,23 +399,23 @@
   "esp_frame": {
    "link": "link3",
    "kind": "print",
-   "volume_mm3": 13678.0,
-   "mass_g": 11.02,
+   "volume_mm3": 13591.0,
+   "mass_g": 10.95,
    "com_mm": [
-    0.0,
-    26.48,
-    25.3
+    -0.0,
+    26.55,
+    25.12
    ]
   },
   "pcb_forearm_595_npn": {
    "link": "link3",
    "kind": "buy",
-   "volume_mm3": 705.5,
+   "volume_mm3": 633.5,
    "mass_g": 6.0,
    "com_mm": [
     -10.8,
     -0.03,
-    41.44
+    40.18
    ]
   },
   "pcb_mpu6050": {
@@ -429,26 +429,37 @@
     29.85
    ]
   },
+  "gear_J4_pinion_12T": {
+   "link": "link3",
+   "kind": "print",
+   "volume_mm3": 276.7,
+   "mass_g": 0.22,
+   "com_mm": [
+    0.0,
+    19.95,
+    60.8
+   ]
+  },
   "wrist_drive_hub": {
    "link": "link4",
    "kind": "print",
-   "volume_mm3": 1689.8,
-   "mass_g": 1.36,
+   "volume_mm3": 4398.6,
+   "mass_g": 3.55,
    "com_mm": [
-    18.95,
-    -0.0,
-    14.45
+    0.0,
+    19.95,
+    8.49
    ]
   },
   "wrist_gripper_body": {
    "link": "link4",
    "kind": "print",
-   "volume_mm3": 33617.0,
-   "mass_g": 27.1,
+   "volume_mm3": 33602.0,
+   "mass_g": 27.08,
    "com_mm": [
-    -1.22,
-    -0.03,
-    38.76
+    -0.21,
+    -1.04,
+    38.75
    ]
   },
   "servo_SG90": {
@@ -619,34 +630,34 @@
   "cable_forearm_J4_motor": {
    "link": "link3",
    "kind": "cable",
-   "volume_mm3": 149.4,
-   "mass_g": 0.12,
+   "volume_mm3": 119.6,
+   "mass_g": 0.1,
    "com_mm": [
+    -0.0,
     0.0,
-    0.0,
-    46.2
+    43.4
    ]
   },
   "cable_forearm_SG90": {
    "link": "link3",
    "kind": "cable",
-   "volume_mm3": 117.2,
-   "mass_g": 0.09,
+   "volume_mm3": 120.5,
+   "mass_g": 0.1,
    "com_mm": [
-    -5.85,
     -0.0,
-    60.19
+    -5.39,
+    59.94
    ]
   },
   "cable_wrist_SG90": {
    "link": "link4",
    "kind": "cable",
-   "volume_mm3": 83.3,
-   "mass_g": 0.07,
+   "volume_mm3": 127.4,
+   "mass_g": 0.1,
    "com_mm": [
-    -15.16,
-    0.0,
-    18.1
+    -2.2,
+    -9.63,
+    21.35
    ]
   },
   "endstop_J1_holder": {
@@ -721,8 +732,8 @@
    "volume_mm3": 651.4,
    "mass_g": 0.52,
    "com_mm": [
+    -12.02,
     -13.5,
-    12.02,
     64.17
    ]
   },
@@ -732,8 +743,8 @@
    "volume_mm3": 144.4,
    "mass_g": 0.12,
    "com_mm": [
+    -7.15,
     -13.5,
-    7.15,
     63.61
    ]
   },
@@ -743,8 +754,8 @@
    "volume_mm3": 4.9,
    "mass_g": 0.0,
    "com_mm": [
+    -6.21,
     -19.08,
-    6.21,
     63.48
    ]
   },
@@ -894,23 +905,23 @@
   "hardware_link3": {
    "link": "link3",
    "kind": "hw",
-   "volume_mm3": 734.8,
-   "mass_g": 5.8,
+   "volume_mm3": 849.9,
+   "mass_g": 6.71,
    "com_mm": [
-    3.39,
-    10.3,
-    43.19
+    -1.26,
+    12.19,
+    45.54
    ]
   },
   "hardware_link4": {
    "link": "link4",
    "kind": "hw",
-   "volume_mm3": 619.0,
-   "mass_g": 4.89,
+   "volume_mm3": 630.4,
+   "mass_g": 4.98,
    "com_mm": [
-    4.41,
-    -0.0,
-    54.95
+    0.99,
+    3.86,
+    54.45
    ]
   },
   "hardware_desk": {
@@ -931,6 +942,8 @@
   "L1": 80.0,
   "L2": 80.0,
   "WRIST_TO_GRIP": 30.0,
+  "WRIST_ROT": 90.0,
+  "J4_AXIS": "Y",
   "FZ": 64.7,
   "TOP_CAM": [
    80.0,
