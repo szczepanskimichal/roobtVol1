@@ -1,5 +1,4 @@
 import mujoco          # physics
-import mujoco.viewer   # 3D window
 
 from arm import Arm    # our robot
 
@@ -63,10 +62,100 @@ def ik_demo(arm, viewer):  # fingertips to points in mm, angles worked out by IK
     arm.go_to(viewer, 0, 150, 60, 3)     # to the left side
     arm.go_to(viewer, 300, 0, 60, 3)     # too far: just prints a message
 
-def park(arm, viewer):  # fold the arm and rest it on its end stops
+def down_demo(arm, viewer):  # gripper always pointing down
+    arm.go_down(viewer, 100, 0, 30, 3)     # in front, 3 cm above the desk
+    arm.go_down(viewer, 100, 0, 12, 2)     # down, just above the desk
+    arm.go_down(viewer, 100, 0, 30, 2)     # back up
+    arm.go_down(viewer, 80, 80, 20, 3)     # diagonally to the left
+    arm.go_down(viewer, 0, 100, 20, 3)     # fully to the left
+    arm.go_down(viewer, 100, 0, 0, 2)      # into the desk: "too low", stays put
+    arm.go_down(viewer, 150, 0, 30, 3)     # too far for the wrist: message
+
+def pick_and_place(arm, viewer):  # take the block from the front, put it on the left
+    arm.open_gripper()                       # open the fingers first
+    arm.go_down(viewer, 100, 0, 30, 2)       # above the block
+    arm.go_down(viewer, 100, 0, 12, 1.5)     # down around the block
+    arm.close_gripper()                      # grab
+    arm.wait(viewer, 1)                      # give the fingers time to close
+    arm.go_down(viewer, 100, 0, 30, 1.5)     # lift
+    arm.go_down(viewer, 0, 100, 30, 3)       # carry it to the left
+    arm.go_down(viewer, 0, 100, 14, 1.5)     # put it down
+    arm.open_gripper()                       # let go
+    arm.wait(viewer, 1)
+    arm.go_down(viewer, 0, 100, 30, 1.5)     # move away upwards
+
+def move_block(arm, viewer, x1, y1, x2, y2):  # take a block from (x1, y1) and put it at (x2, y2)
+    arm.open_gripper()                       # open the fingers first
+    arm.go_down(viewer, x1, y1, 30, 2)       # above the block
+    arm.go_down(viewer, x1, y1, 12, 1.5)     # down around the block
+    arm.close_gripper()                      # grab
+    arm.wait(viewer, 1)                      # give the fingers time to close
+    arm.go_down(viewer, x1, y1, 30, 1.5)     # lift
+    arm.go_down(viewer, x2, y2, 30, 3)       # carry it to the new place
+    arm.go_down(viewer, x2, y2, 14, 1.5)     # put it down
+    arm.open_gripper()                       # let go
+    arm.wait(viewer, 1)                      # give the fingers time to open
+    arm.go_down(viewer, x2, y2, 30, 1.5)     # move away upwards
+
+def tidy_blocks(arm, viewer):  # put all five cubes in one row on the left
+    move_block(arm, viewer, 100, 0, -50, 95)    # orange
+    move_block(arm, viewer, 87, -50, -25, 95)   # blue
+    move_block(arm, viewer, -50, -87, 0, 95)    # green
+    move_block(arm, viewer, 0, -100, 25, 95)    # red
+    move_block(arm, viewer, 87, 50, 50, 95)     # yellow
+
+def stack_block(arm, viewer, x1, y1, x2, y2, level):  # put a block on the tower, level 1 = second cube
+    arm.open_gripper()                        # open the fingers first
+    arm.go_down(viewer, x1, y1, 30, 2)        # above the block
+    arm.go_down(viewer, x1, y1, 12, 1.5)      # down around the block
+    arm.close_gripper()                       # grab
+    arm.wait(viewer, 1)                       # give the fingers time to close
+    arm.go_down(viewer, x1, y1, 30, 1.5)      # lift
+    arm.go_down(viewer, x2, y2, 36, 3)        # carry it over the tower
+    arm.go_down(viewer, x2, y2, 14 + 10 * level, 1.5)  # down onto the tower, 10 mm per level
+    arm.open_gripper()                        # let go
+    arm.wait(viewer, 1)                       # give the fingers time to open
+    arm.go_down(viewer, x2, y2, 36, 1.5)      # move away upwards
+
+def stack_block_over(arm, viewer, x1, y1, x2, y2, level):  # same, but reaching over from the other side
+    top = 14 + 10 * level                     # height to put the block down
+    arm.open_gripper()                        # open the fingers first
+    arm.go_over(viewer, x1, y1, 30, 2)        # above the block
+    arm.go_over(viewer, x1, y1, 12, 1.5)      # down around the block
+    arm.close_gripper()                       # grab
+    arm.wait(viewer, 1)                       # give the fingers time to close
+    arm.go_over(viewer, x1, y1, 30, 1.5)      # lift
+    arm.go_over(viewer, x2, y2, top + 12, 3)  # carry it over the tower
+    arm.go_over(viewer, x2, y2, top, 1.5)     # down onto the tower
+    arm.open_gripper()                        # let go
+    arm.wait(viewer, 1)                       # give the fingers time to open
+    arm.go_over(viewer, x2, y2, top + 12, 1.5)  # move away upwards
+
+def build_tower(arm, viewer):  # one tower, four cubes
+    move_block(arm, viewer, 100, 0, 63.6, -63.6)          # orange: the base
+    stack_block(arm, viewer, 87, -50, 63.6, -63.6, 1)     # blue: level 1
+    stack_block(arm, viewer, 87, 50, 63.6, -63.6, 2)      # yellow: level 2
+    stack_block_over(arm, viewer, 0, -100, 63.6, -63.6, 3)  # red: level 3, from the other side
+
+def marker_to_cup(arm, viewer):  # put the red marker into the cup, next to the blue pen
+    arm.open_gripper()                          # open the fingers first
+    arm.go_down(viewer, -86.6, 50, 30, 3)       # above the middle of the marker
+    arm.go_down(viewer, -86.6, 50, 13, 1.5)     # down around it
+    arm.close_gripper()                         # grab
+    arm.wait(viewer, 1)                         # give the fingers time to close
+    arm.go_down(viewer, -86.6, 50, 30, 1.5)     # lift
+    arm.go_side(viewer, -138.6, 80, 190, 3)     # high up, gripper level: the marker now stands upright
+    arm.go_side(viewer, 137.8, 64.3, 190, 3)    # turn to the cup, high above the pen
+    arm.line_side(viewer, 137.8, 64.3, 190, 50, 4)  # straight down into the cup, gripper stays level
+    arm.open_gripper()                          # let go, the marker stands in the cup
+    arm.wait(viewer, 1)                         # give the fingers time to open
+    arm.line_side(viewer, 137.8, 64.3, 50, 190, 3)  # straight up out of the cup
+
+def park(arm, viewer):  # fold the arm and curl the gripper towards the body
     #                       base, shoulder, elbow, wrist
-    arm.move_smooth(viewer, [0, 0, 0, 0], 3)          # straight up first
+    #arm.move_smooth(viewer, [0, 0, 0, 0], 3)          # straight up first
     arm.move_smooth(viewer, [0, 111, -130, 0], 4)     # fold: shoulder forward, elbow back
+    arm.move_smooth(viewer, [0, 111, -130, -60], 1.5) # curl the gripper in towards the body
 
 arm = Arm()            # create the robot
 arm.speed = 2  # whole show twice as fast
@@ -78,7 +167,12 @@ with mujoco.viewer.launch_passive(arm.model, arm.data) as viewer:  # open window
     #pick_pen(arm, viewer)  # 2. take the pen
     #dance(arm, viewer)     # 3. dance with it
     #give_pen(arm, viewer)  # 4. give it to you
-    ik_demo(arm, viewer)      # 4. demonstrate inverse kinematics
+    #ik_demo(arm, viewer)      # 4. demonstrate inverse kinematics
+    #down_demo(arm, viewer)    # 4. demonstrate gripper always pointing down
+    #pick_and_place(arm, viewer)  # 4. pick up and place an object
+    #tidy_blocks(arm, viewer)     # 4. tidy up the desk
+    #build_tower(arm, viewer)    # 4. build a tower of blocks
+    marker_to_cup(arm, viewer)  # 4. put the marker into the cup
     park(arm, viewer)      # 5. fold and rest
 
     while viewer.is_running():  # keep the window open until you close it

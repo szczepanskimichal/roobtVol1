@@ -16,26 +16,43 @@
     <geom name="desk" type="plane" size="0.6 0.6 0.01" material="desk" friction="0.8 0.01 0.001"/>
     <!-- paper sheet A5 -->
     <geom name="paper" type="box" pos="0.135 -0.01 0.0005" size="0.074 0.105 0.0005" rgba="0.98 0.98 0.96 1" contype="0" conaffinity="0"/>
-    <!-- pen cup: 8 walls -->
-    <body name="cup" pos="0.15 0.07 0">
-      <geom type="cylinder" size="0.02 0.002" pos="0 0 0.002" rgba="0.15 0.45 0.75 1"/>
-      <geom type="box" size="0.0025 0.008 0.022" pos="0.018 0 0.022" rgba="0.15 0.45 0.75 1"/>
-      <geom type="box" size="0.0025 0.008 0.022" pos="-0.018 0 0.022" rgba="0.15 0.45 0.75 1"/>
-      <geom type="box" size="0.008 0.0025 0.022" pos="0 0.018 0.022" rgba="0.15 0.45 0.75 1"/>
-      <geom type="box" size="0.008 0.0025 0.022" pos="0 -0.018 0.022" rgba="0.15 0.45 0.75 1"/>
-      <geom type="box" size="0.0025 0.008 0.022" pos="0.0127 0.0127 0.022" euler="0 0 0.785" rgba="0.15 0.45 0.75 1"/>
-      <geom type="box" size="0.0025 0.008 0.022" pos="-0.0127 -0.0127 0.022" euler="0 0 0.785" rgba="0.15 0.45 0.75 1"/>
-      <geom type="box" size="0.0025 0.008 0.022" pos="0.0127 -0.0127 0.022" euler="0 0 -0.785" rgba="0.15 0.45 0.75 1"/>
-      <geom type="box" size="0.0025 0.008 0.022" pos="-0.0127 0.0127 0.022" euler="0 0 -0.785" rgba="0.15 0.45 0.75 1"/>
+    <!-- pen cup: 8 walls, wide enough for the pen and the marker -->
+    <body name="cup" pos="0.165 0.077 0">
+      <geom type="cylinder" size="0.032 0.002" pos="0 0 0.002" rgba="0.15 0.45 0.75 1"/>
+      <geom type="box" size="0.0025 0.0124 0.022" pos="0.03 0 0.022" rgba="0.15 0.45 0.75 1"/>
+      <geom type="box" size="0.0025 0.0124 0.022" pos="-0.03 0 0.022" rgba="0.15 0.45 0.75 1"/>
+      <geom type="box" size="0.0124 0.0025 0.022" pos="0 0.03 0.022" rgba="0.15 0.45 0.75 1"/>
+      <geom type="box" size="0.0124 0.0025 0.022" pos="0 -0.03 0.022" rgba="0.15 0.45 0.75 1"/>
+      <geom type="box" size="0.0025 0.0124 0.022" pos="0.0212 0.0212 0.022" euler="0 0 0.785" rgba="0.15 0.45 0.75 1"/>
+      <geom type="box" size="0.0025 0.0124 0.022" pos="-0.0212 -0.0212 0.022" euler="0 0 0.785" rgba="0.15 0.45 0.75 1"/>
+      <geom type="box" size="0.0025 0.0124 0.022" pos="0.0212 -0.0212 0.022" euler="0 0 -0.785" rgba="0.15 0.45 0.75 1"/>
+      <geom type="box" size="0.0025 0.0124 0.022" pos="-0.0212 0.0212 0.022" euler="0 0 -0.785" rgba="0.15 0.45 0.75 1"/>
+    </body>
+    <!-- four small cubes to pick up (10 x 10 x 10 mm) -->
+    <body name="block" pos="0.1 0 0.005">
+      <freejoint name="block"/>
+      <geom name="block" type="box" size="0.005 0.005 0.005" mass="0.005" rgba="0.95 0.6 0.1 1" friction="1.2 0.02 0.001" condim="4"/>
+    </body>
+    <body name="block2" pos="0.087 -0.05 0.005">
+      <freejoint name="block2"/>
+      <geom name="block2" type="box" size="0.005 0.005 0.005" mass="0.005" rgba="0.2 0.4 0.95 1" friction="1.2 0.02 0.001" condim="4"/>
+    </body>
+    <body name="block4" pos="0 -0.1 0.005">
+      <freejoint name="block4"/>
+      <geom name="block4" type="box" size="0.005 0.005 0.005" mass="0.005" rgba="0.9 0.2 0.2 1" friction="1.2 0.02 0.001" condim="4"/>
+    </body>
+    <body name="block5" pos="0.087 0.05 0.005">
+      <freejoint name="block5"/>
+      <geom name="block5" type="box" size="0.005 0.005 0.005" mass="0.005" rgba="0.95 0.9 0.2 1" friction="1.2 0.02 0.001" condim="4"/>
     </body>
     <!-- 12 cm pen standing in the cup -->
-    <body name="pen" pos="0.15 0.07 0.064">
+    <body name="pen" pos="0.165 0.077 0.064">
       <freejoint name="pen"/>
       <geom name="pen" type="capsule" size="0.005 0.055" mass="0.012" rgba="0.1 0.2 0.8 1" friction="1.2 0.02 0.001" condim="4"/>
       <geom type="capsule" size="0.0052 0.012" pos="0 0 0.045" mass="0.001" rgba="0.95 0.95 0.95 1" contype="0" conaffinity="0"/>
     </body>
-    <!-- short marker for drawing -->
-    <body name="marker" pos="0.06 -0.12 0.006">
+    <!-- short marker for drawing, lying behind the robot on the left -->
+    <body name="marker" pos="-0.0866 0.05 0.006" euler="0 0 1.0472">
       <freejoint name="marker"/>
       <geom name="marker" type="capsule" size="0.006 0.036" euler="1.5708 0 0" mass="0.010" rgba="0.85 0.1 0.15 1" friction="1.2 0.02 0.001" condim="4"/>
       <site name="marker_tip" pos="0 -0.042 0" size="0.0015" rgba="0 0 0 1"/>
