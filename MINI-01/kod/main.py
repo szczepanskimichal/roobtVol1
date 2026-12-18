@@ -177,9 +177,9 @@ with mujoco.viewer.launch_passive(arm.model, arm.data) as viewer:  # open window
     #spot = arm.find_green(picture)                    # find the green cube in the picture
     #print("cube in the picture at pixel:", spot)      # where in the picture
     #print("cube on the desk at mm:", arm.pixel_to_mm(spot[0], spot[1]))  # where on the desk    
+    greet(arm, viewer)     # 1. hello
     fetch_green(arm, viewer)     # 4. find the green cube with the camera and fetch it
     
-    #greet(arm, viewer)     # 1. hello
     #pick_pen(arm, viewer)  # 2. take the pen
     #dance(arm, viewer)     # 3. dance with it
     #give_pen(arm, viewer)  # 4. give it to you
